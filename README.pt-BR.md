@@ -33,7 +33,7 @@ flowchart LR
     C --> D["Observabilidade<br/>(Prometheus, Grafana)"]
 ```
 
-Mais sobre a parte de infraestrutura: [Estudo de caso de infraestrutura](docs/infra-case-study/README.md).
+Mais sobre a parte de infraestrutura: [Estudo de caso de infraestrutura](docs/infra-case-study/README.pt-BR.md).
 
 ## O que este portfólio demonstra
 

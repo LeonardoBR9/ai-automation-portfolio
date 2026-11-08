@@ -1,6 +1,8 @@
 # Infrastructure Case Study
 
-[Back to portfolio](../../README.md) | [Voltar ao portfólio](../../README.pt-BR.md)
+**English** | [Português](README.pt-BR.md)
+
+[Back to portfolio](../../README.md)
 
 > **Resumo (PT):** visão abstrata da infraestrutura que sustenta automações em produção: um plano de controle e nós de execução com Coolify, Traefik e Tailscale; checklist de hardening; rotina de atualização com versões fixadas por digest, backup verificado por SHA-256 e rollback; e observabilidade com Prometheus e Grafana. O texto é deliberadamente genérico: não há fornecedores, endereços, domínios, hostnames nem quantidades por servidor, e não há captura de tela nem gráfico de métricas reais.
 
