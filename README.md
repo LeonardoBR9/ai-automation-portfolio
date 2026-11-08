@@ -2,6 +2,8 @@
 
 **English** | [Português](README.pt-BR.md)
 
+> n8n automation, AI agents and RAG, backed by production infrastructure practices.
+
 ## Profile
 
 **Leonardo Lima Chaves**
@@ -11,6 +13,27 @@ Specialties: AI automation, conversational AI agents, n8n, messaging/WhatsApp in
 ## Summary
 
 This repository presents small, didactic examples of AI-driven automation built with n8n: conversational agents, retrieval-augmented answers, message routing, scheduling logic and reminders. The examples are intentionally generic and use fictional data. They illustrate ideas, not production systems.
+
+## Production results
+
+The examples in this repository are didactic. The results below come from real production work, with no client names disclosed:
+
+- 5 active automation operations running for clients.
+- Lead response time reduced from 1h30 to under 1 minute, including outside business hours.
+- 50+ Docker/Coolify containers running in production.
+- Monitoring with Prometheus and Grafana.
+- SSH key-based access, with internal services reachable only through Tailscale.
+
+Architecture overview (illustrative, didactic examples only):
+
+```mermaid
+flowchart LR
+    A["n8n workflows<br/>(examples)"] --> B["Integrations and AI<br/>(messaging, agents, RAG)"]
+    B --> C["Data and infrastructure<br/>(Docker, Coolify, Tailscale)"]
+    C --> D["Observability<br/>(Prometheus, Grafana)"]
+```
+
+More on the infrastructure side: [Infrastructure case study](docs/infra-case-study/README.md).
 
 ## What this portfolio demonstrates
 

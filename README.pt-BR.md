@@ -2,6 +2,8 @@
 
 [English](README.md) | **Português**
 
+> Automação com n8n, agentes de IA e RAG, sustentados por práticas de infraestrutura em produção.
+
 ## Perfil
 
 **Leonardo Lima Chaves**
@@ -11,6 +13,27 @@ Especialidades: automação com IA, agentes de IA conversacionais, n8n, integra�
 ## Resumo
 
 Este repositório reúne exemplos pequenos e didáticos de automação com IA construídos em n8n: agentes conversacionais, respostas com recuperação de contexto (RAG), roteamento de mensagens, lógica de agendamento e lembretes. Os exemplos são genéricos de propósito e usam dados fictícios. Eles ilustram ideias, não sistemas de produção.
+
+## Resultados em produção
+
+Os exemplos deste repositório são didáticos. Os resultados abaixo vêm de trabalho real em produção, sem divulgar nomes de clientes:
+
+- 5 operações ativas de automação rodando para clientes.
+- Tempo de resposta a leads reduzido de 1h30 para menos de 1 minuto, inclusive fora do horário comercial.
+- Mais de 50 containers Docker/Coolify em produção.
+- Monitoramento com Prometheus e Grafana.
+- Acesso por chave SSH, com serviços internos acessíveis apenas via Tailscale.
+
+Visão geral da arquitetura (ilustrativa, apenas exemplos didáticos):
+
+```mermaid
+flowchart LR
+    A["Workflows n8n<br/>(exemplos)"] --> B["Integrações e IA<br/>(mensageria, agentes, RAG)"]
+    B --> C["Dados e infraestrutura<br/>(Docker, Coolify, Tailscale)"]
+    C --> D["Observabilidade<br/>(Prometheus, Grafana)"]
+```
+
+Mais sobre a parte de infraestrutura: [Estudo de caso de infraestrutura](docs/infra-case-study/README.md).
 
 ## O que este portfólio demonstra
 
