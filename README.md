@@ -62,6 +62,17 @@ Goal: route messages, collect enrollment details, check a simulated slot and con
 Flow: webhook → normalize → switch → AI agent → simulated check → confirm or offer alternatives; schedule trigger → reminder.
 Files: [`workflows/02-enrollment-scheduling-example.json`](workflows/02-enrollment-scheduling-example.json) · [`workflows/02-enrollment-scheduling-example.md`](workflows/02-enrollment-scheduling-example.md)
 
+## Live demos
+
+Two interactive demos run on a dedicated, rate-limited stack. They only accept synthetic or non-sensitive data and stay disabled until explicitly activated.
+
+| Demo | Page | Docs |
+|---|---|---|
+| Data analyst agent: upload a CSV, ask in plain language, get SQL, analysis and charts | [proll.ia.br/demos/analista-dados](https://proll.ia.br/demos/analista-dados) | [docs](docs/live-demos/analista-dados.md) · [`03-live-data-analyst-demo.json`](workflows/03-live-data-analyst-demo.json) |
+| Knowledge assistant with agentic RAG: vector search and tools, answers with verified citations | [proll.ia.br/demos/rag-agentico](https://proll.ia.br/demos/rag-agentico) | [docs](docs/live-demos/rag-agentico.md) · [`04-live-agentic-rag-demo.json`](workflows/04-live-agentic-rag-demo.json) |
+
+> The page links go live only after the demos are activated. Sample data (synthetic): [`examples/data/`](examples/data/README.md) and [`examples/knowledge-base/`](examples/knowledge-base/README.md). Unlike examples 01 and 02, these workflows add input validation, rate limiting, spend caps and an isolated sandbox.
+
 ## How to import and use safely
 
 1. In n8n choose **Workflows → Import from file** and select a `.json` from `workflows/`.
