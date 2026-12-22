@@ -94,7 +94,10 @@ RATE_SQL = ("WITH k AS (SELECT encode(sha256(convert_to($1,'UTF8')),'hex') h),"
 COMMON_VALIDATE = r"""
 const b = $input.first().json.body || {};
 const hd = $input.first().json.headers || {};
-const ip = String(hd['cf-connecting-ip'] || hd['x-real-ip'] || String(hd['x-forwarded-for'] || '').split(',')[0] || 'unknown').trim();
+// identidade do visitante = ÚLTIMO elemento de X-Forwarded-For (o IP remoto que o proxy grava; o proxy descarta o XFF do cliente).
+// Não lê CF-Connecting-IP/X-Real-Ip/primeiro XFF: forjáveis se o proxy não os sobrescrever. Sem XFF -> balde único 'unknown' (mais restritivo).
+const xff = String(hd['x-forwarded-for'] || '').split(',').map(s => s.trim()).filter(Boolean);
+const ip = xff.length ? xff[xff.length - 1] : 'unknown';
 const cfg = $('Config').first().json;
 const bad = (m) => [{json:{valid:false,status:400,body:{ok:false,error:m}}}];
 const question = typeof b.question === 'string' ? b.question.trim() : '';
