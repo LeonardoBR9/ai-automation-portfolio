@@ -41,6 +41,7 @@ Duas chamadas ao modelo no máximo (planejar e explicar), sem laços autônomos.
 - **Defesa em profundidade:** o DuckDB roda com acesso externo desligado e configuração travada; o contêiner tem sistema de arquivos somente leitura, `tmpfs` limitado, todas as *capabilities* removidas e **rede interna sem saída para a internet**.
 - **Conteúdo não confiável:** o CSV e a pergunta ficam em blocos delimitados e o prompt proíbe seguir instruções neles.
 - **Privacidade:** nada é persistido; o CSV vive apenas na memória/`tmpfs` da requisição. O limite por visitante guarda só um *hash* com sal. As execuções do workflow não salvam dados (sucesso e erro).
+- **CORS e IP no proxy:** o proxy reverso é a única autoridade de CORS: remove qualquer `Access-Control-*` vindo do n8n (o nó Webhook reflete a `Origin` quando `allowedOrigins` não está definido) e adiciona os seus só para a origem do site. Sem Cloudflare na frente, descarte também `CF-Connecting-IP`/`True-Client-IP` enviados pelo cliente, pois a chave do limite por visitante os lê antes de `X-Real-Ip`.
 - **Editor privado:** o editor do n8n não é exposto; a página só chama o webhook da demo.
 
 ## Como testar

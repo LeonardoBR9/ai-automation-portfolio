@@ -45,6 +45,7 @@ Chamadas por pergunta: 1 de planejamento, 1 *embedding* e 1 de resposta. Não h�
 - **Ferramentas em lista fechada:** só busca vetorial no corpus público e função de glossário. A busca na web **não existe** nesta versão (sem provedor nem chave). Se vier a existir, será com domínios permitidos e no máximo 3 resultados.
 - **Banco dedicado:** pgvector separado do banco do n8n; a demo usa um papel somente leitura no corpus, com `statement_timeout` curto.
 - **Privacidade:** o *rate limit* e a memória guardam apenas *hashes* com sal; execuções do workflow não salvam dados.
+- **CORS e IP no proxy:** o proxy reverso é a única autoridade de CORS: remove qualquer `Access-Control-*` vindo do n8n (o nó Webhook reflete a `Origin` quando `allowedOrigins` não está definido) e adiciona os seus só para a origem do site. Sem Cloudflare na frente, descarte também `CF-Connecting-IP`/`True-Client-IP` enviados pelo cliente, pois a chave do limite por visitante os lê antes de `X-Real-Ip`.
 
 ## Como testar
 
