@@ -4,13 +4,13 @@
 
 Workflow: [`workflows/04-live-agentic-rag-demo.json`](../../workflows/04-live-agentic-rag-demo.json) · Corpus: [`examples/knowledge-base/`](../../examples/knowledge-base/README.md)
 
-> **Status:** os links públicos entram no ar somente após a ativação autorizada. O workflow é exportado **inativo** e **sem credenciais**.
+> **Status:** a página [demos.proll.ia.br/rag-agentico/](https://demos.proll.ia.br/rag-agentico/) está publicada; a demo só responde após a ativação autorizada (até lá a página mostra "offline" e não faz nenhuma chamada de rede). O workflow é exportado **inativo** e **sem credenciais**. O código do site está em [`site/`](../../site/).
 
 ## Arquitetura
 
 ```mermaid
 flowchart LR
-    P["Página estática<br/>(pergunta)"] -->|"POST JSON · CORS restrito"| W["Webhook n8n"]
+    P["Página estática<br/>(pergunta)"] -->|"POST JSON · CORS aplicado pelo proxy reverso (só a origem do site)"| W["Webhook n8n"]
     W --> V["Validação + rate limit<br/>3 perguntas / 10 min"]
     V --> MEM["Memória curta da sessão<br/>(últimas 3 trocas, TTL 30 min)"]
     MEM --> PL["Orquestrador (modelo)<br/>plano estruturado: kb · glossário · fora do escopo"]

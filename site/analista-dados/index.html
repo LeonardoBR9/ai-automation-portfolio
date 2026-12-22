@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b0808">
+<title>Agente analista de dados (demo ao vivo) | ProLL IA</title>
+<meta name="description" content="Demo ao vivo: escolha um CSV sintético, pergunte em linguagem simples e veja SQL, análise e gráfico gerados com IA.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://demos.proll.ia.br/analista-dados/">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="preload" href="/assets/fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/styles.css">
+<script src="/config.js"></script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="top"><div class="wrap">
+<a href="/" aria-label="Demos ProLL IA — início"><img src="/assets/logo.svg" alt="ProLL IA" width="160" height="32"></a>
+<nav aria-label="Navegação das demos">
+<a href="/">Início</a><a href="/analista-dados/" aria-current="page">Analista de dados</a><a href="/rag-agentico/">RAG agêntico</a>
+<a href="https://proll.ia.br/">proll.ia.br</a></nav>
+</div></header>
+<main id="conteudo">
+<div class="wrap page">
+<p class="crumbs"><a href="/">Demos</a> / Analista de dados</p>
+<p class="kicker">Demo ao vivo <span class="chip" data-demo-status="analista" data-label="Analista"></span></p>
+<h1>Agente analista de dados</h1>
+<p class="lead">Escolha um CSV sintético (ou envie o seu), pergunte em linguagem simples e receba o <strong>SQL</strong> executado, a <strong>análise</strong> e o <strong>gráfico</strong>. O SQL é validado antes de rodar e o código do gráfico vem de templates fixos.</p>
+<div class="notice" role="note"><strong>Aviso de uso:</strong> dados sintéticos ou não sensíveis. Limite de 1 análise a cada 10 minutos. Não envie dados pessoais ou confidenciais. Nada do que você enviar é guardado além do necessário para responder.</div>
+<div id="mode-banner" class="banner" hidden role="status"></div>
+<form id="demo-form" class="panel" novalidate>
+<fieldset><legend>1. Escolha os dados</legend>
+<div class="row">
+<button type="button" class="btn btn-ghost" data-sample="vendas-regionais" data-needs-online>Exemplo: vendas regionais</button>
+<button type="button" class="btn btn-ghost" data-sample="atendimento-sla" data-needs-online>Exemplo: atendimento e SLA</button>
+<button type="button" class="btn btn-ghost" data-sample="campanhas-marketing" data-needs-online>Exemplo: campanhas de marketing</button>
+</div>
+<label class="label" for="csv-file">ou envie um CSV (até 1 MiB, 5.000 linhas, 25 colunas, UTF-8, sem fórmulas)</label>
+<input id="csv-file" type="file" accept=".csv,text/csv" data-needs-online>
+<p id="csv-info" class="hint" aria-live="polite">Nenhum arquivo selecionado.</p>
+</fieldset>
+<div><label class="label" for="question">2. Pergunte (até 1.000 caracteres)</label>
+<textarea id="question" rows="3" maxlength="1000" placeholder="Ex.: Qual região teve a maior receita e como evoluiu por mês?" data-needs-online></textarea></div>
+<div class="row"><button id="submit" type="submit" class="btn btn-primary" data-needs-online>Analisar</button><span id="status" class="status" role="status" aria-live="polite"></span></div>
+</form>
+<section id="result" class="result" hidden aria-label="Resultado">
+<h2>Resultado</h2>
+<p id="r-explanation" class="explain"></p>
+<figure id="r-chart-wrap" class="chart" hidden><img id="r-chart" alt="" width="770" height="396"><figcaption id="r-chart-cap"></figcaption></figure>
+<div class="cols2">
+<div><h3>SQL executado (validado: somente SELECT)</h3><pre class="code" id="r-sql"></pre></div>
+<div><h3>Código Python derivado do template</h3><pre class="code" id="r-py"></pre></div>
+</div>
+<h3>Tabela resumida <span id="r-rows-info" class="hint"></span></h3>
+<div class="tablewrap"><table id="r-table"></table></div>
+</section>
+<section class="limits" aria-labelledby="lim"><h2 id="lim">Limites e segurança</h2>
+<ul><li>1 análise de CSV a cada 10 minutos por visitante; pergunta de até 1.000 caracteres.</li>
+<li>Execução isolada: 30 s, 512 MiB, sem acesso à internet; arquivos temporários apagados ao final.</li>
+<li>O conteúdo do CSV é tratado como dado não confiável: instruções dentro dele são ignoradas.</li>
+<li>Código e workflows: <a href="https://github.com/LeonardoBR9/ai-automation-portfolio">repositório no GitHub</a>.</li></ul></section>
+</div>
+</main>
+<footer><div class="wrap"><span>ProLL IA — demos de portfólio com dados sintéticos.</span>
+<span><a href="https://github.com/LeonardoBR9/ai-automation-portfolio">Código e workflows no GitHub</a></span></div></footer>
+<script src="/assets/app.js" defer></script>
+<script src="/assets/samples.js" defer></script>
+<script src="/assets/analista.js" defer></script>
+</body>
+</html>

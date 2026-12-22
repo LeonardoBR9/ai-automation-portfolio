@@ -4,13 +4,13 @@
 
 Workflow: [`workflows/03-live-data-analyst-demo.json`](../../workflows/03-live-data-analyst-demo.json) · Dados de exemplo: [`examples/data/`](../../examples/data/README.md)
 
-> **Status:** os links públicos entram no ar somente após a ativação autorizada. O workflow é exportado **inativo** e **sem credenciais**.
+> **Status:** a página [demos.proll.ia.br/analista-dados/](https://demos.proll.ia.br/analista-dados/) está publicada; a demo só responde após a ativação autorizada (até lá a página mostra "offline" e não faz nenhuma chamada de rede). O workflow é exportado **inativo** e **sem credenciais**. O código do site está em [`site/`](../../site/).
 
 ## Arquitetura
 
 ```mermaid
 flowchart LR
-    P["Página estática<br/>(upload CSV + pergunta)"] -->|"POST JSON · CORS só da origem do site"| W["Webhook n8n"]
+    P["Página estática<br/>(upload CSV + pergunta)"] -->|"POST JSON · CORS aplicado pelo proxy reverso (só a origem do site)"| W["Webhook n8n"]
     W --> V["Validação de entrada<br/>1 MiB · 5.000 linhas · 25 colunas"]
     V --> R["Rate limit lógico<br/>1 análise / 10 min (hash)"]
     R --> S1["Sandbox: perfil do CSV<br/>(esquema + 5 linhas)"]
@@ -21,6 +21,8 @@ flowchart LR
 ```
 
 Duas chamadas ao modelo no máximo (planejar e explicar), sem laços autônomos.
+
+> **Concorrência:** o sandbox atende uma execução por vez. Se estiver ocupado, o workflow responde `429` com `Retry-After: 10` e uma mensagem amigável.
 
 ## Limites
 

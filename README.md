@@ -68,10 +68,10 @@ Two interactive demos run on a dedicated, rate-limited stack. They only accept s
 
 | Demo | Page | Docs |
 |---|---|---|
-| Data analyst agent: upload a CSV, ask in plain language, get SQL, analysis and charts | [proll.ia.br/demos/analista-dados](https://proll.ia.br/demos/analista-dados) | [docs](docs/live-demos/analista-dados.md) · [`03-live-data-analyst-demo.json`](workflows/03-live-data-analyst-demo.json) |
-| Knowledge assistant with agentic RAG: vector search and tools, answers with verified citations | [proll.ia.br/demos/rag-agentico](https://proll.ia.br/demos/rag-agentico) | [docs](docs/live-demos/rag-agentico.md) · [`04-live-agentic-rag-demo.json`](workflows/04-live-agentic-rag-demo.json) |
+| Data analyst agent: upload a CSV, ask in plain language, get SQL, analysis and charts | [demos.proll.ia.br/analista-dados](https://demos.proll.ia.br/analista-dados/) | [docs](docs/live-demos/analista-dados.md) · [`03-live-data-analyst-demo.json`](workflows/03-live-data-analyst-demo.json) |
+| Knowledge assistant with agentic RAG: vector search and tools, answers with verified citations | [demos.proll.ia.br/rag-agentico](https://demos.proll.ia.br/rag-agentico/) | [docs](docs/live-demos/rag-agentico.md) · [`04-live-agentic-rag-demo.json`](workflows/04-live-agentic-rag-demo.json) |
 
-> The page links go live only after the demos are activated. Sample data (synthetic): [`examples/data/`](examples/data/README.md) and [`examples/knowledge-base/`](examples/knowledge-base/README.md). Unlike examples 01 and 02, these workflows add input validation, rate limiting, spend caps and an isolated sandbox.
+> The static site lives in [`site/`](site/) and is published at `demos.proll.ia.br`. Each page shows an "offline" notice until the demo is explicitly activated (`site/config.js`). Sample data (synthetic): [`examples/data/`](examples/data/README.md) and [`examples/knowledge-base/`](examples/knowledge-base/README.md). Unlike examples 01 and 02, these workflows add input validation, rate limiting, spend caps and an isolated sandbox.
 
 ## How to import and use safely
 
