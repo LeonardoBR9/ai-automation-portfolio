@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b0808">
+<title>Demos ao vivo de IA | ProLL IA</title>
+<meta name="description" content="Demos públicas de portfólio da ProLL IA: agente analista de dados e RAG agêntico, com dados sintéticos e limites visíveis.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://demos.proll.ia.br/">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="preload" href="/assets/fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/styles.css">
+<script src="/config.js"></script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="top"><div class="wrap">
+<a href="/" aria-label="Demos ProLL IA — início"><img src="/assets/logo.svg" alt="ProLL IA" width="160" height="32"></a>
+<nav aria-label="Navegação das demos">
+<a href="/" aria-current="page">Início</a><a href="/analista-dados/">Analista de dados</a><a href="/rag-agentico/">RAG agêntico</a>
+<a href="https://proll.ia.br/">proll.ia.br</a></nav>
+</div></header>
+<main id="conteudo">
+<div class="wrap">
+<section class="hero" aria-labelledby="h1">
+<div>
+<p class="kicker">Demos ao vivo · ProLL IA</p>
+<h1 id="h1">Veja a IA <em>trabalhando</em>, não só prometendo.</h1>
+<p class="lead">Dois agentes de verdade, com limites e proteções visíveis: um analista que lê o seu CSV e mostra o SQL que executou, e uma busca em base de conhecimento que só responde com fonte conferida.</p>
+<div class="meta">
+<span class="chip" data-demo-status="analista" data-label="Analista"></span>
+<span class="chip" data-demo-status="rag" data-label="RAG"></span>
+</div>
+</div>
+<div class="stack" aria-hidden="true">
+<div class="layer l1"><span class="dim">-- SQL validado: só SELECT</span><br><b>SELECT</b> regiao, <b>SUM</b>(receita)<br><b>FROM</b> data <b>GROUP BY</b> regiao;</div>
+<div class="layer l2"><span class="dim">resposta com fontes</span><br>“…prazo de 2 dias úteis.” <b>[S1]</b><br><span class="dim">verificada contra o corpus</span></div>
+</div>
+</section>
+
+<div class="notice" role="note"><strong>Aviso de uso:</strong> use apenas dados sintéticos ou não sensíveis. Não envie dados pessoais, sigilosos, de clientes ou arquivos confidenciais. As demos têm limite de uso por visitante.</div>
+
+<section class="demos" aria-label="Demos disponíveis">
+<article class="card">
+<span class="num" aria-hidden="true">01</span>
+<p class="kicker">Agente analista de dados</p>
+<h2>Pergunte ao seu CSV em português.</h2>
+<p>Escolha um CSV sintético (ou envie o seu), faça uma pergunta e receba análise, gráfico, o <strong>SQL executado</strong> e o código derivado do template. O texto do modelo nunca é executado.</p>
+<ul><li>SQL validado antes de rodar (somente SELECT)</li><li>Execução isolada, sem internet, 30 s e 512 MiB</li></ul>
+<a class="btn btn-primary" href="/analista-dados/">Abrir o analista</a>
+</article>
+<article class="card">
+<span class="num" aria-hidden="true">02</span>
+<p class="kicker">RAG agêntico</p>
+<h2>Respostas só com fonte conferida.</h2>
+<p>Pergunte sobre automação, RAG e agentes. A resposta cita trechos do corpus e é verificada: sem fonte suficiente, o agente diz que não sabe.</p>
+<ul><li>Citações checadas contra as fontes recuperadas</li><li>Resistente a instruções dentro do conteúdo</li></ul>
+<a class="btn btn-primary" href="/rag-agentico/">Abrir o RAG</a>
+</article>
+</section>
+
+<ol class="steps" aria-label="Como funciona">
+<li><strong>Entrada validada</strong><span>Tamanho, formato e conteúdo checados antes de qualquer modelo.</span></li>
+<li><strong>Agente com guardrails</strong><span>SQL por AST, gráfico por template, citação por verificação.</span></li>
+<li><strong>Resposta auditável</strong><span>Você vê o SQL, o código e as fontes que sustentam o resultado.</span></li>
+</ol>
+
+<ul class="facts" aria-label="Limites">
+<li><b>1 / 10 min</b><span>análise de CSV por visitante</span></li>
+<li><b>3 / 10 min</b><span>perguntas ao RAG por visitante</span></li>
+<li><b>1 MiB</b><span>CSV de até 5.000 linhas e 25 colunas</span></li>
+<li><b>0 dados</b><span>guardados além do necessário para responder</span></li>
+</ul>
+</div>
+</main>
+<footer><div class="wrap"><span>ProLL IA — demos de portfólio com dados sintéticos.</span>
+<span><a href="https://github.com/LeonardoBR9/ai-automation-portfolio">Código e workflows no GitHub</a></span></div></footer>
+<script src="/assets/app.js" defer></script>
+</body>
+</html>

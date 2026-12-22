@@ -1,0 +1,1201 @@
+data,regiao,canal,produto,unidades,receita,desconto,margem
+2026-01-01,Nordeste,Parceiros,Plano Basico,5,237.02,0.05,0.634
+2026-01-01,Norte,Loja fisica,Consultoria,2,1513.0,0.15,0.25
+2026-01-02,Sul,Televendas,Plano Pro,1,123.41,0.05,0.504
+2026-01-02,Centro-Oeste,Loja online,Plano Basico,3,119.76,0.2,0.45
+2026-01-02,Sudeste,Loja online,Consultoria,9,7609.5,0.05,0.36
+2026-01-02,Nordeste,Televendas,Modulo Extra,2,59.8,0,0.678
+2026-01-02,Sul,Televendas,Modulo Extra,3,80.73,0.1,0.629
+2026-01-02,Norte,Parceiros,Plano Basico,6,269.46,0.1,0.524
+2026-01-03,Sudeste,Loja online,Consultoria,6,5073.0,0.05,0.382
+2026-01-03,Sudeste,Parceiros,Plano Equipe,7,2320.85,0.05,0.461
+2026-01-03,Sul,Parceiros,Plano Equipe,7,1954.4,0.2,0.286
+2026-01-03,Sudeste,Loja online,Plano Basico,9,426.64,0.05,0.566
+2026-01-03,Sul,Loja fisica,Plano Basico,4,169.66,0.15,0.491
+2026-01-03,Norte,Televendas,Plano Equipe,2,628.2,0.1,0.355
+2026-01-04,Nordeste,Televendas,Plano Equipe,2,628.2,0.1,0.411
+2026-01-04,Norte,Parceiros,Plano Pro,5,617.02,0.05,0.502
+2026-01-04,Norte,Parceiros,Consultoria,5,3337.5,0.25,0.191
+2026-01-04,Nordeste,Loja online,Consultoria,3,2536.5,0.05,0.315
+2026-01-04,Centro-Oeste,Parceiros,Consultoria,4,3026.0,0.15,0.247
+2026-01-05,Norte,Loja fisica,Modulo Extra,7,198.83,0.05,0.627
+2026-01-05,Sul,Loja online,Plano Pro,4,441.66,0.15,0.43
+2026-01-05,Sudeste,Loja online,Plano Basico,9,449.1,0,0.645
+2026-01-05,Centro-Oeste,Loja online,Plano Basico,2,94.81,0.05,0.576
+2026-01-05,Norte,Televendas,Plano Basico,1,49.9,0,0.571
+2026-01-06,Nordeste,Parceiros,Plano Equipe,4,1326.2,0.05,0.418
+2026-01-06,Nordeste,Loja online,Plano Basico,8,379.24,0.05,0.549
+2026-01-06,Norte,Televendas,Modulo Extra,1,29.9,0,0.71
+2026-01-06,Nordeste,Televendas,Modulo Extra,1,25.41,0.15,0.575
+2026-01-07,Nordeste,Parceiros,Modulo Extra,3,85.21,0.05,0.645
+2026-01-07,Norte,Loja fisica,Plano Basico,5,237.02,0.05,0.567
+2026-01-08,Sul,Loja online,Modulo Extra,5,149.5,0,0.723
+2026-01-08,Sudeste,Loja online,Consultoria,6,4806.0,0.1,0.328
+2026-01-08,Centro-Oeste,Loja online,Plano Equipe,4,1396.0,0,0.499
+2026-01-09,Sul,Loja online,Plano Pro,7,909.3,0,0.593
+2026-01-09,Sudeste,Loja online,Modulo Extra,10,269.1,0.1,0.598
+2026-01-09,Sudeste,Loja fisica,Consultoria,11,7832.0,0.2,0.247
+2026-01-09,Norte,Loja online,Plano Basico,7,296.91,0.15,0.482
+2026-01-10,Sul,Loja fisica,Consultoria,9,6808.5,0.15,0.225
+2026-01-10,Centro-Oeste,Loja online,Plano Basico,1,49.9,0,0.621
+2026-01-11,Centro-Oeste,Parceiros,Consultoria,1,756.5,0.15,0.269
+2026-01-11,Sudeste,Parceiros,Plano Pro,6,740.43,0.05,0.478
+2026-01-11,Sul,Loja online,Plano Pro,1,129.9,0,0.58
+2026-01-12,Norte,Loja fisica,Modulo Extra,2,56.81,0.05,0.661
+2026-01-12,Nordeste,Parceiros,Consultoria,5,3337.5,0.25,0.17
+2026-01-13,Sudeste,Loja online,Plano Equipe,12,3769.2,0.1,0.449
+2026-01-13,Nordeste,Loja online,Consultoria,10,8455.0,0.05,0.337
+2026-01-13,Sudeste,Parceiros,Consultoria,1,667.5,0.25,0.172
+2026-01-14,Centro-Oeste,Televendas,Plano Basico,4,199.6,0,0.619
+2026-01-14,Nordeste,Parceiros,Consultoria,3,2536.5,0.05,0.272
+2026-01-14,Nordeste,Televendas,Consultoria,1,845.5,0.05,0.364
+2026-01-15,Norte,Parceiros,Modulo Extra,2,56.81,0.05,0.68
+2026-01-16,Nordeste,Parceiros,Plano Basico,5,237.02,0.05,0.574
+2026-01-16,Norte,Parceiros,Consultoria,6,4539.0,0.15,0.296
+2026-01-16,Sudeste,Loja fisica,Plano Basico,15,748.5,0,0.622
+2026-01-16,Norte,Loja fisica,Plano Equipe,3,889.95,0.15,0.362
+2026-01-16,Norte,Loja online,Consultoria,4,3560.0,0,0.376
+2026-01-16,Centro-Oeste,Loja fisica,Plano Equipe,7,2198.7,0.1,0.358
+2026-01-17,Norte,Loja fisica,Plano Basico,6,254.49,0.15,0.563
+2026-01-17,Sul,Parceiros,Modulo Extra,2,56.81,0.05,0.61
+2026-01-18,Centro-Oeste,Televendas,Modulo Extra,1,26.91,0.1,0.629
+2026-01-18,Sul,Parceiros,Modulo Extra,2,53.82,0.1,0.625
+2026-01-19,Nordeste,Parceiros,Plano Basico,1,44.91,0.1,0.498
+2026-01-19,Sudeste,Parceiros,Plano Pro,7,863.84,0.05,0.5
+2026-01-19,Sul,Televendas,Plano Basico,7,296.91,0.15,0.514
+2026-01-19,Centro-Oeste,Loja online,Plano Equipe,8,2373.2,0.15,0.346
+2026-01-19,Sudeste,Loja fisica,Modulo Extra,10,284.05,0.05,0.678
+2026-01-19,Norte,Televendas,Plano Pro,2,207.84,0.2,0.421
+2026-01-20,Sul,Parceiros,Modulo Extra,4,101.66,0.15,0.564
+2026-01-20,Nordeste,Televendas,Plano Pro,2,259.8,0,0.54
+2026-01-20,Norte,Loja fisica,Plano Basico,5,199.6,0.2,0.422
+2026-01-20,Sudeste,Loja online,Plano Equipe,6,1989.3,0.05,0.436
+2026-01-20,Centro-Oeste,Loja fisica,Plano Pro,2,220.83,0.15,0.426
+2026-01-21,Sul,Loja online,Plano Pro,3,370.22,0.05,0.491
+2026-01-21,Sul,Parceiros,Plano Pro,1,123.41,0.05,0.529
+2026-01-21,Norte,Loja online,Modulo Extra,4,119.6,0,0.726
+2026-01-21,Sudeste,Loja fisica,Consultoria,15,13350.0,0,0.412
+2026-01-22,Nordeste,Parceiros,Plano Basico,4,159.68,0.2,0.506
+2026-01-22,Nordeste,Televendas,Plano Equipe,1,296.65,0.15,0.327
+2026-01-22,Sudeste,Televendas,Consultoria,5,4450.0,0,0.412
+2026-01-23,Norte,Televendas,Plano Pro,1,129.9,0,0.504
+2026-01-23,Sudeste,Loja online,Plano Equipe,5,1745.0,0,0.554
+2026-01-23,Sudeste,Televendas,Plano Equipe,5,1570.5,0.1,0.354
+2026-01-23,Nordeste,Loja online,Consultoria,5,3560.0,0.2,0.208
+2026-01-23,Sul,Televendas,Modulo Extra,3,85.21,0.05,0.603
+2026-01-23,Norte,Loja fisica,Plano Basico,3,119.76,0.2,0.474
+2026-01-24,Sudeste,Loja online,Plano Pro,1,103.92,0.2,0.433
+2026-01-24,Nordeste,Loja fisica,Modulo Extra,7,188.37,0.1,0.638
+2026-01-25,Sul,Loja fisica,Consultoria,16,14240.0,0,0.409
+2026-01-25,Norte,Parceiros,Modulo Extra,1,28.4,0.05,0.675
+2026-01-25,Sudeste,Parceiros,Plano Basico,5,224.55,0.1,0.526
+2026-01-25,Nordeste,Parceiros,Modulo Extra,6,161.46,0.1,0.592
+2026-01-25,Sudeste,Parceiros,Modulo Extra,5,142.03,0.05,0.658
+2026-01-25,Centro-Oeste,Loja fisica,Plano Pro,4,415.68,0.2,0.367
+2026-01-26,Norte,Loja fisica,Plano Equipe,1,314.1,0.1,0.402
+2026-01-26,Norte,Loja online,Consultoria,4,3204.0,0.1,0.28
+2026-01-26,Centro-Oeste,Loja fisica,Plano Basico,7,314.37,0.1,0.524
+2026-01-27,Nordeste,Loja online,Consultoria,5,4450.0,0,0.383
+2026-01-27,Sul,Televendas,Plano Basico,4,199.6,0,0.617
+2026-01-27,Sul,Loja fisica,Plano Equipe,10,3141.0,0.1,0.398
+2026-01-27,Nordeste,Loja fisica,Plano Basico,2,89.82,0.1,0.573
+2026-01-28,Sudeste,Televendas,Consultoria,2,1780.0,0,0.377
+2026-01-28,Norte,Loja fisica,Plano Pro,1,129.9,0,0.517
+2026-01-28,Sul,Loja online,Plano Equipe,9,3141.0,0,0.466
+2026-01-28,Centro-Oeste,Parceiros,Consultoria,5,4005.0,0.1,0.276
+2026-01-28,Nordeste,Parceiros,Plano Pro,4,441.66,0.15,0.482
+2026-01-28,Norte,Televendas,Modulo Extra,2,47.84,0.2,0.552
+2026-01-29,Centro-Oeste,Televendas,Modulo Extra,1,26.91,0.1,0.627
+2026-01-29,Nordeste,Loja online,Modulo Extra,6,179.4,0,0.649
+2026-01-29,Centro-Oeste,Televendas,Modulo Extra,3,89.7,0,0.665
+2026-01-29,Centro-Oeste,Televendas,Plano Pro,1,129.9,0,0.545
+2026-01-30,Nordeste,Loja online,Plano Equipe,6,1675.2,0.2,0.322
+2026-01-30,Nordeste,Parceiros,Consultoria,2,1691.0,0.05,0.359
+2026-01-30,Sudeste,Loja online,Plano Pro,3,389.7,0,0.532
+2026-01-30,Norte,Loja online,Consultoria,4,3204.0,0.1,0.273
+2026-01-31,Norte,Loja online,Consultoria,2,1424.0,0.2,0.213
+2026-01-31,Sul,Parceiros,Plano Equipe,6,1675.2,0.2,0.27
+2026-02-01,Sudeste,Parceiros,Modulo Extra,8,227.24,0.05,0.66
+2026-02-01,Sudeste,Televendas,Consultoria,5,4227.5,0.05,0.362
+2026-02-02,Nordeste,Televendas,Modulo Extra,1,28.4,0.05,0.687
+2026-02-02,Centro-Oeste,Loja online,Plano Pro,5,519.6,0.2,0.418
+2026-02-02,Centro-Oeste,Loja fisica,Plano Pro,3,350.73,0.1,0.451
+2026-02-02,Sudeste,Televendas,Plano Basico,4,189.62,0.05,0.573
+2026-02-02,Sudeste,Parceiros,Plano Equipe,4,1116.8,0.2,0.299
+2026-02-03,Sul,Parceiros,Consultoria,5,4005.0,0.1,0.29
+2026-02-03,Centro-Oeste,Loja online,Modulo Extra,4,107.64,0.1,0.593
+2026-02-03,Sudeste,Loja fisica,Plano Pro,2,259.8,0,0.542
+2026-02-03,Sudeste,Parceiros,Plano Basico,7,331.83,0.05,0.537
+2026-02-04,Norte,Loja online,Modulo Extra,9,215.28,0.2,0.572
+2026-02-04,Nordeste,Loja online,Modulo Extra,6,170.43,0.05,0.681
+2026-02-04,Norte,Parceiros,Consultoria,1,845.5,0.05,0.353
+2026-02-05,Sudeste,Loja online,Modulo Extra,8,227.24,0.05,0.705
+2026-02-05,Nordeste,Loja fisica,Plano Basico,1,47.4,0.05,0.595
+2026-02-05,Centro-Oeste,Loja fisica,Modulo Extra,8,239.2,0,0.711
+2026-02-05,Sul,Loja online,Plano Basico,5,212.07,0.15,0.516
+2026-02-05,Centro-Oeste,Televendas,Modulo Extra,2,47.84,0.2,0.606
+2026-02-05,Sudeste,Loja online,Plano Basico,5,249.5,0,0.591
+2026-02-06,Centro-Oeste,Parceiros,Plano Basico,3,112.27,0.25,0.399
+2026-02-06,Nordeste,Loja fisica,Modulo Extra,6,161.46,0.1,0.651
+2026-02-07,Nordeste,Televendas,Plano Equipe,3,994.65,0.05,0.444
+2026-02-07,Centro-Oeste,Parceiros,Consultoria,4,3204.0,0.1,0.307
+2026-02-07,Norte,Parceiros,Plano Equipe,2,663.1,0.05,0.478
+2026-02-08,Nordeste,Parceiros,Plano Equipe,4,1047.0,0.25,0.359
+2026-02-08,Nordeste,Loja fisica,Plano Pro,5,519.6,0.2,0.406
+2026-02-08,Sudeste,Loja online,Consultoria,12,9612.0,0.1,0.3
+2026-02-08,Norte,Loja fisica,Plano Equipe,4,1396.0,0,0.473
+2026-02-08,Sul,Loja fisica,Consultoria,10,8455.0,0.05,0.349
+2026-02-09,Norte,Loja online,Plano Pro,1,116.91,0.1,0.474
+2026-02-09,Sul,Loja fisica,Modulo Extra,7,188.37,0.1,0.643
+2026-02-09,Nordeste,Loja fisica,Plano Pro,7,863.84,0.05,0.563
+2026-02-09,Norte,Televendas,Plano Basico,2,89.82,0.1,0.544
+2026-02-09,Norte,Loja online,Plano Pro,1,116.91,0.1,0.471
+2026-02-09,Norte,Televendas,Plano Basico,1,47.4,0.05,0.581
+2026-02-09,Nordeste,Loja fisica,Consultoria,3,2269.5,0.15,0.292
+2026-02-09,Centro-Oeste,Loja fisica,Plano Equipe,8,2652.4,0.05,0.476
+2026-02-10,Nordeste,Loja online,Plano Pro,1,123.41,0.05,0.444
+2026-02-10,Sul,Televendas,Consultoria,3,2670.0,0,0.367
+2026-02-10,Nordeste,Loja online,Plano Basico,6,254.49,0.15,0.529
+2026-02-10,Nordeste,Parceiros,Plano Pro,5,552.07,0.15,0.469
+2026-02-11,Sul,Parceiros,Modulo Extra,5,142.03,0.05,0.616
+2026-02-11,Nordeste,Parceiros,Plano Pro,4,493.62,0.05,0.482
+2026-02-11,Sul,Parceiros,Plano Equipe,10,3315.5,0.05,0.424
+2026-02-11,Nordeste,Televendas,Plano Pro,4,519.6,0,0.579
+2026-02-11,Nordeste,Loja online,Plano Pro,3,389.7,0,0.564
+2026-02-11,Centro-Oeste,Televendas,Consultoria,3,2536.5,0.05,0.376
+2026-02-12,Sudeste,Televendas,Plano Equipe,2,698.0,0,0.47
+2026-02-12,Centro-Oeste,Parceiros,Plano Pro,8,935.28,0.1,0.539
+2026-02-12,Norte,Parceiros,Plano Pro,3,311.76,0.2,0.392
+2026-02-13,Centro-Oeste,Loja online,Plano Basico,3,134.73,0.1,0.572
+2026-02-13,Norte,Parceiros,Consultoria,3,2269.5,0.15,0.207
+2026-02-14,Norte,Loja fisica,Plano Pro,1,129.9,0,0.523
+2026-02-14,Norte,Parceiros,Plano Pro,2,246.81,0.05,0.521
+2026-02-14,Sul,Loja fisica,Consultoria,15,12015.0,0.1,0.353
+2026-02-14,Centro-Oeste,Televendas,Plano Equipe,1,349.0,0,0.493
+2026-02-14,Norte,Televendas,Consultoria,2,1780.0,0,0.369
+2026-02-14,Nordeste,Televendas,Plano Equipe,3,889.95,0.15,0.373
+2026-02-14,Centro-Oeste,Loja fisica,Plano Pro,6,779.4,0,0.546
+2026-02-15,Sul,Televendas,Plano Basico,3,127.24,0.15,0.523
+2026-02-15,Nordeste,Loja fisica,Plano Pro,9,1169.1,0,0.566
+2026-02-15,Sul,Parceiros,Modulo Extra,1,28.4,0.05,0.708
+2026-02-15,Nordeste,Loja fisica,Plano Equipe,3,1047.0,0,0.441
+2026-02-15,Norte,Loja fisica,Plano Basico,6,299.4,0,0.675
+2026-02-16,Norte,Televendas,Plano Equipe,2,593.3,0.15,0.356
+2026-02-16,Nordeste,Televendas,Modulo Extra,5,149.5,0,0.723
+2026-02-16,Sudeste,Televendas,Plano Pro,7,863.84,0.05,0.517
+2026-02-16,Centro-Oeste,Loja fisica,Plano Pro,3,311.76,0.2,0.358
+2026-02-17,Nordeste,Loja online,Plano Pro,7,772.91,0.15,0.483
+2026-02-17,Centro-Oeste,Parceiros,Plano Basico,2,79.84,0.2,0.428
+2026-02-17,Sudeste,Loja fisica,Modulo Extra,10,269.1,0.1,0.582
+2026-02-18,Norte,Loja fisica,Plano Equipe,5,1657.75,0.05,0.414
+2026-02-18,Sul,Loja online,Plano Equipe,2,698.0,0,0.472
+2026-02-18,Norte,Loja fisica,Modulo Extra,3,89.7,0,0.738
+2026-02-18,Centro-Oeste,Loja online,Consultoria,4,3026.0,0.15,0.301
+2026-02-19,Nordeste,Parceiros,Consultoria,1,845.5,0.05,0.4
+2026-02-19,Norte,Loja fisica,Modulo Extra,3,85.21,0.05,0.664
+2026-02-19,Nordeste,Loja online,Plano Pro,4,493.62,0.05,0.505
+2026-02-19,Centro-Oeste,Parceiros,Consultoria,6,4806.0,0.1,0.302
+2026-02-19,Centro-Oeste,Parceiros,Modulo Extra,3,80.73,0.1,0.703
+2026-02-20,Norte,Loja fisica,Plano Pro,4,467.64,0.1,0.476
+2026-02-20,Centro-Oeste,Loja online,Plano Basico,5,212.07,0.15,0.523
+2026-02-21,Centro-Oeste,Loja fisica,Modulo Extra,5,149.5,0,0.693
+2026-02-21,Sul,Parceiros,Plano Equipe,1,296.65,0.15,0.358
+2026-02-21,Sudeste,Loja fisica,Consultoria,3,2136.0,0.2,0.247
+2026-02-21,Norte,Parceiros,Plano Equipe,1,314.1,0.1,0.351
+2026-02-22,Centro-Oeste,Loja fisica,Plano Pro,7,818.37,0.1,0.462
+2026-02-22,Sul,Loja online,Consultoria,4,2848.0,0.2,0.276
+2026-02-22,Sul,Parceiros,Plano Pro,7,727.44,0.2,0.4
+2026-02-22,Norte,Loja online,Plano Pro,3,389.7,0,0.51
+2026-02-22,Norte,Loja online,Consultoria,1,756.5,0.15,0.282
+2026-02-22,Norte,Loja fisica,Plano Basico,1,49.9,0,0.578
+2026-02-22,Sul,Parceiros,Plano Pro,1,97.43,0.25,0.356
+2026-02-23,Sudeste,Televendas,Consultoria,6,5073.0,0.05,0.327
+2026-02-23,Sudeste,Loja online,Consultoria,1,801.0,0.1,0.314
+2026-02-23,Sudeste,Parceiros,Modulo Extra,7,198.83,0.05,0.696
+2026-02-23,Norte,Televendas,Plano Basico,1,42.41,0.15,0.499
+2026-02-23,Sul,Parceiros,Plano Pro,3,292.28,0.25,0.361
+2026-02-24,Centro-Oeste,Televendas,Plano Basico,1,39.92,0.2,0.437
+2026-02-24,Sul,Televendas,Plano Basico,4,159.68,0.2,0.503
+2026-02-24,Nordeste,Televendas,Plano Pro,1,116.91,0.1,0.508
+2026-02-24,Centro-Oeste,Parceiros,Plano Pro,2,194.85,0.25,0.351
+2026-02-24,Sudeste,Televendas,Consultoria,9,6408.0,0.2,0.202
+2026-02-24,Centro-Oeste,Loja fisica,Plano Basico,3,149.7,0,0.612
+2026-02-24,Norte,Televendas,Plano Equipe,1,314.1,0.1,0.392
+2026-02-25,Sul,Parceiros,Plano Equipe,5,1657.75,0.05,0.402
+2026-02-25,Nordeste,Loja fisica,Plano Equipe,5,1745.0,0,0.481
+2026-02-25,Norte,Televendas,Plano Pro,2,259.8,0,0.554
+2026-02-26,Centro-Oeste,Parceiros,Plano Basico,7,279.44,0.2,0.39
+2026-02-26,Sudeste,Parceiros,Plano Basico,9,426.64,0.05,0.595
+2026-02-26,Sul,Loja online,Plano Equipe,5,1745.0,0,0.482
+2026-02-26,Norte,Parceiros,Plano Pro,1,123.41,0.05,0.522
+2026-02-26,Nordeste,Loja online,Plano Basico,3,127.24,0.15,0.516
+2026-02-26,Nordeste,Parceiros,Consultoria,1,667.5,0.25,0.188
+2026-02-26,Norte,Parceiros,Plano Basico,1,37.42,0.25,0.436
+2026-02-27,Norte,Loja fisica,Plano Equipe,3,994.65,0.05,0.415
+2026-02-28,Sul,Loja online,Plano Pro,4,441.66,0.15,0.438
+2026-02-28,Centro-Oeste,Loja fisica,Consultoria,5,4450.0,0,0.381
+2026-02-28,Centro-Oeste,Loja fisica,Plano Equipe,5,1745.0,0,0.5
+2026-03-01,Sul,Loja online,Plano Equipe,15,4449.75,0.15,0.352
+2026-03-02,Centro-Oeste,Loja online,Plano Pro,1,116.91,0.1,0.473
+2026-03-02,Sudeste,Loja online,Modulo Extra,18,538.2,0,0.665
+2026-03-02,Centro-Oeste,Loja online,Plano Pro,4,519.6,0,0.563
+2026-03-02,Sul,Loja online,Plano Equipe,8,2652.4,0.05,0.452
+2026-03-03,Norte,Parceiros,Plano Pro,6,662.49,0.15,0.422
+2026-03-03,Sul,Televendas,Consultoria,8,7120.0,0,0.378
+2026-03-03,Sudeste,Loja online,Consultoria,7,6230.0,0,0.47
+2026-03-03,Sul,Loja fisica,Modulo Extra,8,227.24,0.05,0.684
+2026-03-03,Centro-Oeste,Loja fisica,Modulo Extra,1,29.9,0,0.693
+2026-03-03,Sudeste,Parceiros,Plano Equipe,7,2076.55,0.15,0.377
+2026-03-03,Norte,Parceiros,Modulo Extra,5,134.55,0.1,0.593
+2026-03-03,Nordeste,Loja online,Plano Pro,3,331.25,0.15,0.466
+2026-03-04,Norte,Televendas,Plano Pro,5,649.5,0,0.613
+2026-03-04,Centro-Oeste,Loja fisica,Plano Pro,4,415.68,0.2,0.416
+2026-03-04,Norte,Parceiros,Plano Pro,6,740.43,0.05,0.541
+2026-03-04,Nordeste,Loja online,Plano Basico,9,359.28,0.2,0.455
+2026-03-04,Sul,Loja online,Plano Pro,10,1104.15,0.15,0.442
+2026-03-05,Norte,Televendas,Plano Basico,3,119.76,0.2,0.46
+2026-03-05,Norte,Loja fisica,Plano Basico,4,159.68,0.2,0.464
+2026-03-05,Sul,Loja fisica,Consultoria,13,9834.5,0.15,0.276
+2026-03-06,Nordeste,Loja online,Consultoria,8,6408.0,0.1,0.275
+2026-03-06,Sudeste,Loja fisica,Plano Equipe,21,6596.1,0.1,0.386
+2026-03-06,Nordeste,Televendas,Plano Basico,3,119.76,0.2,0.445
+2026-03-06,Nordeste,Televendas,Plano Pro,3,370.22,0.05,0.531
+2026-03-07,Centro-Oeste,Televendas,Modulo Extra,3,71.76,0.2,0.533
+2026-03-07,Norte,Televendas,Plano Equipe,3,837.6,0.2,0.293
+2026-03-09,Sul,Parceiros,Consultoria,7,4672.5,0.25,0.136
+2026-03-09,Sul,Loja fisica,Plano Equipe,15,4449.75,0.15,0.364
+2026-03-09,Norte,Loja fisica,Plano Pro,5,617.02,0.05,0.523
+2026-03-09,Centro-Oeste,Parceiros,Plano Equipe,3,942.3,0.1,0.406
+2026-03-10,Sul,Loja online,Plano Basico,9,449.1,0,0.628
+2026-03-10,Centro-Oeste,Loja online,Plano Basico,7,349.3,0,0.601
+2026-03-10,Nordeste,Parceiros,Consultoria,8,6408.0,0.1,0.324
+2026-03-10,Sul,Televendas,Plano Basico,4,199.6,0,0.619
+2026-03-11,Centro-Oeste,Loja online,Plano Equipe,5,1657.75,0.05,0.456
+2026-03-11,Sudeste,Loja online,Consultoria,1,801.0,0.1,0.313
+2026-03-12,Centro-Oeste,Televendas,Plano Pro,1,129.9,0,0.569
+2026-03-12,Sudeste,Loja online,Plano Basico,10,499.0,0,0.601
+2026-03-12,Sul,Loja fisica,Modulo Extra,4,95.68,0.2,0.555
+2026-03-13,Sudeste,Loja online,Modulo Extra,9,215.28,0.2,0.564
+2026-03-13,Centro-Oeste,Parceiros,Plano Basico,6,284.43,0.05,0.608
+2026-03-13,Nordeste,Parceiros,Modulo Extra,2,53.82,0.1,0.604
+2026-03-13,Centro-Oeste,Televendas,Consultoria,3,2403.0,0.1,0.315
+2026-03-13,Sudeste,Parceiros,Plano Basico,9,426.64,0.05,0.554
+2026-03-14,Centro-Oeste,Televendas,Consultoria,2,1780.0,0,0.369
+2026-03-14,Sul,Loja online,Consultoria,15,12682.5,0.05,0.33
+2026-03-14,Centro-Oeste,Parceiros,Modulo Extra,2,53.82,0.1,0.577
+2026-03-14,Nordeste,Loja online,Modulo Extra,5,119.6,0.2,0.557
+2026-03-14,Centro-Oeste,Loja fisica,Plano Basico,7,279.44,0.2,0.507
+2026-03-15,Centro-Oeste,Loja online,Plano Equipe,6,1675.2,0.2,0.312
+2026-03-15,Nordeste,Televendas,Plano Basico,6,254.49,0.15,0.538
+2026-03-16,Sudeste,Parceiros,Consultoria,1,756.5,0.15,0.266
+2026-03-16,Sul,Loja online,Modulo Extra,13,388.7,0,0.69
+2026-03-17,Norte,Televendas,Plano Pro,3,389.7,0,0.48
+2026-03-17,Norte,Loja fisica,Consultoria,2,1513.0,0.15,0.28
+2026-03-17,Sul,Loja fisica,Modulo Extra,7,209.3,0,0.709
+2026-03-17,Centro-Oeste,Loja online,Modulo Extra,5,134.55,0.1,0.582
+2026-03-18,Centro-Oeste,Loja fisica,Plano Basico,15,636.23,0.15,0.492
+2026-03-18,Sul,Loja online,Consultoria,8,6764.0,0.05,0.317
+2026-03-18,Sul,Loja online,Plano Basico,3,127.24,0.15,0.473
+2026-03-18,Sudeste,Parceiros,Modulo Extra,5,134.55,0.1,0.632
+2026-03-20,Centro-Oeste,Televendas,Plano Equipe,1,314.1,0.1,0.377
+2026-03-20,Nordeste,Televendas,Plano Equipe,5,1657.75,0.05,0.462
+2026-03-21,Sul,Loja fisica,Plano Pro,3,389.7,0,0.606
+2026-03-21,Norte,Loja fisica,Plano Basico,4,169.66,0.15,0.534
+2026-03-21,Norte,Televendas,Plano Pro,1,129.9,0,0.521
+2026-03-21,Nordeste,Parceiros,Modulo Extra,9,255.64,0.05,0.677
+2026-03-22,Nordeste,Loja online,Modulo Extra,6,143.52,0.2,0.586
+2026-03-22,Nordeste,Parceiros,Plano Equipe,4,1326.2,0.05,0.482
+2026-03-23,Sudeste,Televendas,Plano Equipe,5,1570.5,0.1,0.404
+2026-03-23,Sudeste,Parceiros,Modulo Extra,11,246.67,0.25,0.469
+2026-03-23,Nordeste,Loja online,Consultoria,9,8010.0,0,0.386
+2026-03-23,Nordeste,Loja fisica,Plano Pro,10,1104.15,0.15,0.444
+2026-03-24,Sudeste,Parceiros,Plano Equipe,10,3141.0,0.1,0.434
+2026-03-25,Sul,Televendas,Consultoria,1,890.0,0,0.375
+2026-03-25,Sudeste,Loja online,Consultoria,10,8010.0,0.1,0.288
+2026-03-25,Norte,Televendas,Plano Basico,1,49.9,0,0.616
+2026-03-25,Nordeste,Parceiros,Modulo Extra,6,161.46,0.1,0.633
+2026-03-26,Centro-Oeste,Loja online,Plano Equipe,5,1570.5,0.1,0.405
+2026-03-26,Sul,Parceiros,Plano Equipe,12,3978.6,0.05,0.464
+2026-03-26,Centro-Oeste,Televendas,Plano Equipe,1,331.55,0.05,0.455
+2026-03-27,Sul,Loja fisica,Plano Basico,15,598.8,0.2,0.451
+2026-03-27,Sul,Loja fisica,Plano Equipe,10,2792.0,0.2,0.288
+2026-03-27,Centro-Oeste,Parceiros,Modulo Extra,5,142.03,0.05,0.626
+2026-03-27,Centro-Oeste,Televendas,Modulo Extra,5,134.55,0.1,0.673
+2026-03-27,Norte,Televendas,Modulo Extra,4,101.66,0.15,0.573
+2026-03-28,Nordeste,Televendas,Plano Basico,4,179.64,0.1,0.568
+2026-03-28,Sudeste,Loja fisica,Plano Equipe,1,349.0,0,0.458
+2026-03-28,Sudeste,Loja fisica,Plano Basico,1,49.9,0,0.602
+2026-03-28,Sudeste,Televendas,Consultoria,1,801.0,0.1,0.322
+2026-03-28,Norte,Parceiros,Modulo Extra,2,44.85,0.25,0.488
+2026-03-28,Sul,Parceiros,Plano Equipe,10,3315.5,0.05,0.475
+2026-03-28,Nordeste,Parceiros,Plano Pro,7,818.37,0.1,0.486
+2026-03-28,Sul,Parceiros,Modulo Extra,5,134.55,0.1,0.605
+2026-03-29,Norte,Parceiros,Plano Equipe,1,331.55,0.05,0.425
+2026-03-30,Norte,Loja fisica,Consultoria,5,4450.0,0,0.37
+2026-03-30,Centro-Oeste,Parceiros,Plano Pro,8,987.24,0.05,0.526
+2026-03-30,Sudeste,Loja online,Plano Pro,7,909.3,0,0.555
+2026-03-30,Nordeste,Televendas,Plano Basico,4,189.62,0.05,0.627
+2026-03-30,Nordeste,Parceiros,Consultoria,8,6764.0,0.05,0.393
+2026-03-30,Nordeste,Loja online,Plano Basico,8,399.2,0,0.627
+2026-03-31,Nordeste,Loja fisica,Plano Pro,10,1299.0,0,0.581
+2026-03-31,Sudeste,Loja fisica,Plano Equipe,11,3647.05,0.05,0.415
+2026-03-31,Nordeste,Televendas,Consultoria,5,3782.5,0.15,0.309
+2026-03-31,Sudeste,Loja fisica,Consultoria,2,1513.0,0.15,0.297
+2026-04-01,Sul,Televendas,Modulo Extra,3,80.73,0.1,0.59
+2026-04-01,Centro-Oeste,Loja online,Plano Basico,3,127.24,0.15,0.489
+2026-04-02,Sudeste,Televendas,Consultoria,6,4272.0,0.2,0.236
+2026-04-02,Sudeste,Loja online,Plano Equipe,10,3315.5,0.05,0.441
+2026-04-02,Nordeste,Parceiros,Plano Basico,4,189.62,0.05,0.54
+2026-04-02,Sul,Loja online,Plano Basico,4,159.68,0.2,0.453
+2026-04-02,Sul,Loja online,Plano Basico,7,314.37,0.1,0.531
+2026-04-02,Sudeste,Loja fisica,Modulo Extra,9,269.1,0,0.673
+2026-04-03,Sudeste,Televendas,Modulo Extra,6,170.43,0.05,0.62
+2026-04-03,Centro-Oeste,Loja online,Plano Basico,8,359.28,0.1,0.523
+2026-04-03,Nordeste,Loja fisica,Modulo Extra,10,299.0,0,0.69
+2026-04-03,Norte,Loja fisica,Consultoria,1,756.5,0.15,0.292
+2026-04-03,Norte,Loja online,Modulo Extra,1,29.9,0,0.713
+2026-04-04,Sudeste,Parceiros,Modulo Extra,6,143.52,0.2,0.562
+2026-04-04,Nordeste,Televendas,Modulo Extra,3,80.73,0.1,0.605
+2026-04-04,Nordeste,Loja online,Modulo Extra,5,142.03,0.05,0.651
+2026-04-05,Sudeste,Loja online,Consultoria,15,13350.0,0,0.372
+2026-04-05,Norte,Parceiros,Plano Pro,5,617.02,0.05,0.493
+2026-04-05,Sul,Loja online,Plano Basico,13,616.26,0.05,0.545
+2026-04-06,Nordeste,Televendas,Plano Pro,3,311.76,0.2,0.432
+2026-04-06,Sudeste,Loja fisica,Consultoria,9,8010.0,0,0.357
+2026-04-07,Nordeste,Parceiros,Plano Pro,2,207.84,0.2,0.421
+2026-04-07,Centro-Oeste,Loja online,Plano Pro,4,519.6,0,0.563
+2026-04-07,Sul,Loja fisica,Plano Pro,11,1428.9,0,0.505
+2026-04-08,Sul,Loja fisica,Plano Equipe,4,1116.8,0.2,0.305
+2026-04-09,Norte,Parceiros,Plano Equipe,2,628.2,0.1,0.39
+2026-04-09,Centro-Oeste,Parceiros,Consultoria,5,4227.5,0.05,0.331
+2026-04-09,Sul,Televendas,Plano Basico,2,89.82,0.1,0.509
+2026-04-10,Sul,Televendas,Plano Basico,6,254.49,0.15,0.537
+2026-04-10,Nordeste,Loja fisica,Consultoria,6,4539.0,0.15,0.22
+2026-04-10,Nordeste,Loja fisica,Plano Basico,4,199.6,0,0.624
+2026-04-11,Nordeste,Loja online,Modulo Extra,2,53.82,0.1,0.634
+2026-04-11,Centro-Oeste,Loja fisica,Plano Equipe,2,593.3,0.15,0.362
+2026-04-12,Norte,Parceiros,Plano Basico,1,42.41,0.15,0.517
+2026-04-12,Centro-Oeste,Televendas,Modulo Extra,4,107.64,0.1,0.579
+2026-04-12,Norte,Loja fisica,Consultoria,6,4272.0,0.2,0.243
+2026-04-12,Sul,Loja online,Plano Pro,11,1357.45,0.05,0.492
+2026-04-12,Sudeste,Loja online,Modulo Extra,7,209.3,0,0.724
+2026-04-12,Sul,Loja fisica,Plano Equipe,5,1745.0,0,0.49
+2026-04-13,Sudeste,Televendas,Plano Pro,7,909.3,0,0.638
+2026-04-13,Norte,Parceiros,Plano Pro,5,519.6,0.2,0.373
+2026-04-14,Centro-Oeste,Televendas,Modulo Extra,4,95.68,0.2,0.576
+2026-04-14,Centro-Oeste,Televendas,Plano Pro,1,129.9,0,0.584
+2026-04-14,Sul,Parceiros,Plano Equipe,3,785.25,0.25,0.249
+2026-04-14,Nordeste,Loja online,Plano Equipe,2,698.0,0,0.484
+2026-04-15,Nordeste,Parceiros,Plano Pro,1,123.41,0.05,0.509
+2026-04-15,Centro-Oeste,Televendas,Plano Equipe,2,558.4,0.2,0.311
+2026-04-15,Sul,Parceiros,Plano Pro,9,993.74,0.15,0.466
+2026-04-17,Centro-Oeste,Loja fisica,Plano Basico,3,119.76,0.2,0.459
+2026-04-17,Sul,Televendas,Plano Equipe,5,1396.0,0.2,0.305
+2026-04-17,Norte,Loja online,Plano Basico,2,99.8,0,0.637
+2026-04-17,Centro-Oeste,Parceiros,Plano Basico,1,47.4,0.05,0.567
+2026-04-17,Nordeste,Parceiros,Plano Pro,2,194.85,0.25,0.385
+2026-04-17,Centro-Oeste,Parceiros,Plano Basico,3,134.73,0.1,0.587
+2026-04-18,Norte,Loja fisica,Consultoria,1,801.0,0.1,0.271
+2026-04-18,Centro-Oeste,Televendas,Plano Pro,3,370.22,0.05,0.512
+2026-04-18,Nordeste,Parceiros,Plano Pro,3,331.25,0.15,0.419
+2026-04-19,Nordeste,Loja fisica,Plano Equipe,3,889.95,0.15,0.357
+2026-04-19,Sul,Loja fisica,Plano Pro,5,649.5,0,0.517
+2026-04-20,Sul,Parceiros,Plano Pro,9,876.83,0.25,0.412
+2026-04-20,Sul,Televendas,Modulo Extra,2,50.83,0.15,0.559
+2026-04-20,Sul,Televendas,Plano Pro,3,389.7,0,0.602
+2026-04-21,Sudeste,Parceiros,Plano Pro,1,123.41,0.05,0.515
+2026-04-21,Centro-Oeste,Loja fisica,Consultoria,6,5073.0,0.05,0.326
+2026-04-21,Norte,Loja online,Consultoria,5,4005.0,0.1,0.286
+2026-04-21,Nordeste,Loja fisica,Plano Equipe,2,698.0,0,0.494
+2026-04-21,Norte,Televendas,Plano Basico,3,142.21,0.05,0.584
+2026-04-23,Sudeste,Loja fisica,Modulo Extra,6,179.4,0,0.681
+2026-04-23,Sudeste,Televendas,Consultoria,4,2848.0,0.2,0.219
+2026-04-23,Norte,Loja online,Plano Basico,4,189.62,0.05,0.56
+2026-04-23,Nordeste,Loja fisica,Plano Equipe,5,1745.0,0,0.497
+2026-04-23,Centro-Oeste,Parceiros,Plano Pro,1,103.92,0.2,0.352
+2026-04-23,Centro-Oeste,Televendas,Modulo Extra,4,113.62,0.05,0.653
+2026-04-23,Sudeste,Televendas,Plano Basico,1,44.91,0.1,0.484
+2026-04-24,Norte,Loja fisica,Plano Equipe,1,296.65,0.15,0.43
+2026-04-24,Centro-Oeste,Parceiros,Plano Basico,2,74.85,0.25,0.396
+2026-04-24,Sul,Loja online,Plano Basico,7,314.37,0.1,0.509
+2026-04-25,Sul,Televendas,Consultoria,2,1513.0,0.15,0.299
+2026-04-25,Nordeste,Loja online,Plano Pro,3,389.7,0,0.475
+2026-04-26,Centro-Oeste,Loja online,Plano Pro,6,701.46,0.1,0.508
+2026-04-26,Norte,Loja fisica,Consultoria,6,4806.0,0.1,0.333
+2026-04-26,Nordeste,Parceiros,Plano Equipe,6,1989.3,0.05,0.475
+2026-04-26,Centro-Oeste,Loja online,Modulo Extra,1,29.9,0,0.718
+2026-04-26,Nordeste,Loja online,Plano Equipe,3,942.3,0.1,0.426
+2026-04-26,Nordeste,Televendas,Modulo Extra,3,89.7,0,0.736
+2026-04-27,Norte,Loja online,Consultoria,3,2670.0,0,0.365
+2026-04-27,Nordeste,Televendas,Modulo Extra,3,71.76,0.2,0.526
+2026-04-28,Sudeste,Loja fisica,Plano Pro,11,1286.01,0.1,0.495
+2026-04-28,Sul,Televendas,Plano Equipe,2,558.4,0.2,0.3
+2026-04-28,Centro-Oeste,Loja online,Plano Pro,5,552.07,0.15,0.484
+2026-04-28,Centro-Oeste,Loja fisica,Modulo Extra,10,299.0,0,0.695
+2026-04-28,Centro-Oeste,Televendas,Plano Equipe,3,1047.0,0,0.462
+2026-04-29,Sul,Parceiros,Plano Equipe,1,279.2,0.2,0.318
+2026-04-29,Sudeste,Televendas,Plano Pro,7,863.84,0.05,0.571
+2026-04-29,Nordeste,Parceiros,Plano Equipe,2,663.1,0.05,0.515
+2026-04-30,Sul,Loja fisica,Modulo Extra,9,255.64,0.05,0.678
+2026-05-01,Sul,Televendas,Modulo Extra,2,56.81,0.05,0.648
+2026-05-01,Centro-Oeste,Televendas,Consultoria,3,2670.0,0,0.363
+2026-05-01,Nordeste,Parceiros,Plano Pro,4,441.66,0.15,0.464
+2026-05-01,Sul,Loja fisica,Plano Pro,18,2338.2,0,0.499
+2026-05-02,Norte,Televendas,Plano Basico,1,44.91,0.1,0.544
+2026-05-02,Nordeste,Televendas,Consultoria,1,890.0,0,0.412
+2026-05-02,Sudeste,Loja online,Plano Equipe,7,1954.4,0.2,0.298
+2026-05-03,Sul,Televendas,Plano Pro,4,519.6,0,0.499
+2026-05-03,Centro-Oeste,Loja online,Consultoria,4,2848.0,0.2,0.224
+2026-05-03,Sul,Parceiros,Modulo Extra,4,89.7,0.25,0.486
+2026-05-03,Norte,Loja online,Plano Equipe,3,994.65,0.05,0.417
+2026-05-03,Centro-Oeste,Loja fisica,Plano Basico,10,424.15,0.15,0.554
+2026-05-04,Nordeste,Televendas,Plano Basico,2,79.84,0.2,0.462
+2026-05-04,Norte,Loja fisica,Plano Basico,3,149.7,0,0.605
+2026-05-04,Norte,Parceiros,Plano Basico,3,127.24,0.15,0.516
+2026-05-05,Sudeste,Loja online,Consultoria,1,712.0,0.2,0.209
+2026-05-05,Sudeste,Loja fisica,Modulo Extra,10,284.05,0.05,0.699
+2026-05-05,Sudeste,Loja online,Plano Pro,11,1286.01,0.1,0.437
+2026-05-05,Centro-Oeste,Loja fisica,Plano Pro,5,617.02,0.05,0.487
+2026-05-06,Sul,Televendas,Plano Equipe,2,558.4,0.2,0.296
+2026-05-07,Centro-Oeste,Televendas,Plano Basico,2,99.8,0,0.632
+2026-05-07,Sudeste,Loja fisica,Plano Basico,3,142.21,0.05,0.56
+2026-05-07,Nordeste,Loja online,Plano Equipe,5,1745.0,0,0.44
+2026-05-07,Sudeste,Parceiros,Consultoria,8,5696.0,0.2,0.237
+2026-05-08,Centro-Oeste,Loja online,Plano Pro,6,740.43,0.05,0.539
+2026-05-08,Centro-Oeste,Televendas,Plano Equipe,6,2094.0,0,0.467
+2026-05-08,Sul,Loja online,Plano Pro,6,779.4,0,0.514
+2026-05-08,Centro-Oeste,Loja fisica,Modulo Extra,11,296.01,0.1,0.609
+2026-05-09,Norte,Televendas,Plano Basico,1,42.41,0.15,0.502
+2026-05-09,Norte,Televendas,Consultoria,1,712.0,0.2,0.304
+2026-05-09,Sul,Loja online,Plano Basico,5,199.6,0.2,0.429
+2026-05-10,Norte,Parceiros,Plano Equipe,1,296.65,0.15,0.347
+2026-05-10,Nordeste,Loja fisica,Consultoria,5,3782.5,0.15,0.233
+2026-05-10,Nordeste,Televendas,Consultoria,4,3560.0,0,0.358
+2026-05-10,Nordeste,Loja fisica,Plano Basico,6,254.49,0.15,0.49
+2026-05-10,Sudeste,Loja online,Modulo Extra,9,255.64,0.05,0.646
+2026-05-10,Norte,Televendas,Plano Pro,1,110.42,0.15,0.362
+2026-05-11,Norte,Parceiros,Consultoria,1,756.5,0.15,0.238
+2026-05-11,Centro-Oeste,Parceiros,Consultoria,4,3382.0,0.05,0.293
+2026-05-11,Norte,Loja online,Plano Basico,6,299.4,0,0.681
+2026-05-11,Nordeste,Televendas,Plano Pro,4,415.68,0.2,0.363
+2026-05-11,Nordeste,Loja fisica,Modulo Extra,7,167.44,0.2,0.588
+2026-05-11,Sudeste,Televendas,Plano Equipe,2,698.0,0,0.515
+2026-05-12,Centro-Oeste,Parceiros,Consultoria,3,2002.5,0.25,0.194
+2026-05-12,Sudeste,Televendas,Plano Equipe,3,942.3,0.1,0.378
+2026-05-12,Nordeste,Parceiros,Modulo Extra,2,44.85,0.25,0.503
+2026-05-12,Centro-Oeste,Parceiros,Plano Equipe,2,523.5,0.25,0.298
+2026-05-12,Sudeste,Loja fisica,Plano Pro,2,259.8,0,0.571
+2026-05-13,Sudeste,Televendas,Modulo Extra,4,119.6,0,0.716
+2026-05-13,Centro-Oeste,Parceiros,Plano Pro,5,487.12,0.25,0.399
+2026-05-13,Norte,Loja online,Consultoria,6,5340.0,0,0.4
+2026-05-13,Norte,Loja online,Plano Pro,3,389.7,0,0.567
+2026-05-14,Norte,Loja online,Plano Pro,4,493.62,0.05,0.515
+2026-05-14,Nordeste,Parceiros,Plano Basico,3,142.21,0.05,0.575
+2026-05-14,Nordeste,Parceiros,Plano Basico,1,39.92,0.2,0.444
+2026-05-15,Sul,Loja fisica,Modulo Extra,10,299.0,0,0.71
+2026-05-15,Sudeste,Parceiros,Plano Pro,4,415.68,0.2,0.44
+2026-05-15,Centro-Oeste,Parceiros,Plano Basico,4,179.64,0.1,0.52
+2026-05-15,Norte,Televendas,Plano Equipe,1,314.1,0.1,0.427
+2026-05-15,Sul,Loja online,Plano Equipe,10,3490.0,0,0.484
+2026-05-15,Sudeste,Televendas,Plano Equipe,2,628.2,0.1,0.376
+2026-05-15,Centro-Oeste,Loja online,Plano Basico,4,179.64,0.1,0.529
+2026-05-16,Norte,Loja fisica,Plano Pro,1,129.9,0,0.539
+2026-05-16,Centro-Oeste,Loja online,Plano Equipe,3,1047.0,0,0.479
+2026-05-16,Nordeste,Loja fisica,Modulo Extra,12,322.92,0.1,0.668
+2026-05-17,Sudeste,Loja fisica,Plano Basico,11,466.56,0.15,0.476
+2026-05-17,Sul,Loja fisica,Plano Equipe,1,349.0,0,0.563
+2026-05-18,Nordeste,Loja fisica,Plano Equipe,10,3490.0,0,0.468
+2026-05-18,Nordeste,Loja online,Plano Pro,5,552.07,0.15,0.419
+2026-05-18,Nordeste,Loja fisica,Modulo Extra,9,215.28,0.2,0.486
+2026-05-18,Centro-Oeste,Televendas,Modulo Extra,5,134.55,0.1,0.605
+2026-05-19,Nordeste,Loja fisica,Modulo Extra,5,149.5,0,0.649
+2026-05-19,Centro-Oeste,Loja online,Modulo Extra,5,149.5,0,0.667
+2026-05-20,Sudeste,Parceiros,Modulo Extra,6,134.55,0.25,0.49
+2026-05-21,Sudeste,Loja online,Plano Pro,2,233.82,0.1,0.489
+2026-05-21,Centro-Oeste,Loja fisica,Plano Basico,3,134.73,0.1,0.537
+2026-05-21,Nordeste,Parceiros,Consultoria,1,845.5,0.05,0.36
+2026-05-21,Sul,Televendas,Modulo Extra,2,59.8,0,0.741
+2026-05-21,Centro-Oeste,Parceiros,Plano Equipe,1,314.1,0.1,0.397
+2026-05-21,Centro-Oeste,Televendas,Consultoria,4,3204.0,0.1,0.356
+2026-05-21,Centro-Oeste,Televendas,Modulo Extra,3,80.73,0.1,0.572
+2026-05-21,Norte,Loja fisica,Plano Basico,4,199.6,0,0.565
+2026-05-22,Nordeste,Loja fisica,Plano Pro,2,233.82,0.1,0.496
+2026-05-22,Nordeste,Loja online,Plano Pro,1,129.9,0,0.538
+2026-05-22,Nordeste,Televendas,Plano Equipe,4,1326.2,0.05,0.451
+2026-05-23,Nordeste,Loja fisica,Plano Pro,10,1104.15,0.15,0.409
+2026-05-23,Centro-Oeste,Parceiros,Plano Pro,6,740.43,0.05,0.5
+2026-05-23,Sul,Loja fisica,Consultoria,14,11214.0,0.1,0.318
+2026-05-23,Centro-Oeste,Televendas,Plano Basico,2,79.84,0.2,0.401
+2026-05-24,Norte,Loja online,Modulo Extra,4,95.68,0.2,0.5
+2026-05-24,Centro-Oeste,Loja online,Plano Pro,2,233.82,0.1,0.498
+2026-05-24,Centro-Oeste,Parceiros,Plano Basico,1,42.41,0.15,0.501
+2026-05-24,Centro-Oeste,Televendas,Plano Equipe,1,349.0,0,0.454
+2026-05-24,Nordeste,Loja online,Modulo Extra,9,228.73,0.15,0.577
+2026-05-24,Sul,Loja online,Plano Equipe,8,2373.2,0.15,0.335
+2026-05-25,Norte,Loja fisica,Plano Equipe,6,1779.9,0.15,0.332
+2026-05-25,Sudeste,Loja fisica,Plano Pro,11,1428.9,0,0.565
+2026-05-25,Centro-Oeste,Loja online,Plano Pro,5,649.5,0,0.505
+2026-05-25,Centro-Oeste,Parceiros,Consultoria,4,3204.0,0.1,0.338
+2026-05-25,Norte,Loja fisica,Modulo Extra,9,269.1,0,0.688
+2026-05-26,Sul,Loja fisica,Modulo Extra,14,418.6,0,0.721
+2026-05-26,Centro-Oeste,Loja fisica,Consultoria,6,5340.0,0,0.418
+2026-05-26,Centro-Oeste,Televendas,Consultoria,4,3560.0,0,0.388
+2026-05-26,Sudeste,Loja fisica,Consultoria,6,4806.0,0.1,0.298
+2026-05-27,Sul,Parceiros,Plano Basico,6,284.43,0.05,0.61
+2026-05-28,Norte,Televendas,Plano Equipe,3,889.95,0.15,0.326
+2026-05-29,Norte,Loja fisica,Plano Basico,7,349.3,0,0.583
+2026-05-29,Nordeste,Parceiros,Plano Pro,4,493.62,0.05,0.51
+2026-05-30,Nordeste,Televendas,Plano Equipe,3,837.6,0.2,0.339
+2026-05-30,Sul,Parceiros,Plano Equipe,6,1884.6,0.1,0.447
+2026-05-30,Nordeste,Parceiros,Consultoria,3,2002.5,0.25,0.215
+2026-05-30,Sudeste,Televendas,Modulo Extra,4,107.64,0.1,0.611
+2026-05-31,Norte,Loja online,Plano Equipe,5,1483.25,0.15,0.411
+2026-05-31,Centro-Oeste,Loja fisica,Modulo Extra,6,161.46,0.1,0.635
+2026-05-31,Sudeste,Loja online,Plano Pro,12,1480.86,0.05,0.544
+2026-06-01,Sul,Parceiros,Consultoria,5,4005.0,0.1,0.318
+2026-06-01,Centro-Oeste,Loja online,Plano Basico,5,237.02,0.05,0.544
+2026-06-01,Nordeste,Parceiros,Plano Pro,4,493.62,0.05,0.505
+2026-06-01,Norte,Loja online,Plano Basico,4,159.68,0.2,0.508
+2026-06-02,Sudeste,Televendas,Plano Basico,8,399.2,0,0.646
+2026-06-03,Sul,Loja online,Modulo Extra,4,95.68,0.2,0.55
+2026-06-03,Norte,Parceiros,Plano Equipe,6,1989.3,0.05,0.438
+2026-06-03,Norte,Televendas,Plano Equipe,2,698.0,0,0.478
+2026-06-03,Sul,Televendas,Consultoria,4,2848.0,0.2,0.235
+2026-06-04,Sudeste,Parceiros,Plano Basico,8,339.32,0.15,0.465
+2026-06-04,Sul,Loja online,Modulo Extra,3,76.24,0.15,0.558
+2026-06-04,Sul,Loja online,Consultoria,8,6052.0,0.15,0.286
+2026-06-04,Sul,Parceiros,Plano Basico,3,119.76,0.2,0.49
+2026-06-05,Centro-Oeste,Parceiros,Plano Pro,6,584.55,0.25,0.346
+2026-06-05,Centro-Oeste,Televendas,Consultoria,3,2670.0,0,0.399
+2026-06-05,Norte,Loja online,Plano Basico,1,44.91,0.1,0.565
+2026-06-05,Centro-Oeste,Loja online,Modulo Extra,4,101.66,0.15,0.604
+2026-06-05,Nordeste,Loja fisica,Modulo Extra,3,89.7,0,0.705
+2026-06-06,Norte,Loja online,Plano Basico,2,94.81,0.05,0.589
+2026-06-06,Sudeste,Loja online,Plano Basico,12,508.98,0.15,0.494
+2026-06-06,Sul,Loja fisica,Plano Pro,10,1169.1,0.1,0.543
+2026-06-07,Sudeste,Loja online,Plano Basico,11,548.9,0,0.581
+2026-06-07,Centro-Oeste,Loja online,Consultoria,6,5340.0,0,0.381
+2026-06-07,Nordeste,Loja fisica,Plano Basico,4,169.66,0.15,0.536
+2026-06-07,Centro-Oeste,Parceiros,Modulo Extra,2,53.82,0.1,0.669
+2026-06-07,Nordeste,Televendas,Modulo Extra,1,29.9,0,0.643
+2026-06-09,Nordeste,Loja online,Consultoria,10,8010.0,0.1,0.29
+2026-06-10,Sul,Televendas,Plano Pro,2,246.81,0.05,0.506
+2026-06-10,Sul,Loja fisica,Plano Pro,17,2208.3,0,0.526
+2026-06-11,Norte,Televendas,Plano Basico,3,142.21,0.05,0.585
+2026-06-11,Sul,Loja fisica,Plano Basico,10,474.05,0.05,0.541
+2026-06-11,Sudeste,Parceiros,Plano Pro,5,584.55,0.1,0.481
+2026-06-11,Nordeste,Televendas,Consultoria,3,2403.0,0.1,0.316
+2026-06-13,Sul,Parceiros,Consultoria,6,5073.0,0.05,0.271
+2026-06-14,Sudeste,Televendas,Plano Pro,5,649.5,0,0.578
+2026-06-14,Norte,Loja fisica,Plano Equipe,5,1745.0,0,0.486
+2026-06-14,Nordeste,Loja online,Consultoria,7,6230.0,0,0.394
+2026-06-15,Norte,Loja online,Plano Equipe,4,1256.4,0.1,0.395
+2026-06-15,Centro-Oeste,Parceiros,Modulo Extra,4,101.66,0.15,0.637
+2026-06-16,Norte,Parceiros,Consultoria,1,801.0,0.1,0.267
+2026-06-16,Centro-Oeste,Loja online,Plano Pro,3,350.73,0.1,0.466
+2026-06-16,Norte,Televendas,Plano Pro,2,259.8,0,0.513
+2026-06-16,Sul,Loja fisica,Modulo Extra,3,89.7,0,0.671
+2026-06-16,Centro-Oeste,Loja online,Plano Equipe,3,1047.0,0,0.468
+2026-06-17,Norte,Televendas,Plano Pro,1,110.42,0.15,0.465
+2026-06-17,Centro-Oeste,Parceiros,Consultoria,5,3782.5,0.15,0.248
+2026-06-17,Sul,Loja online,Consultoria,1,890.0,0,0.393
+2026-06-17,Nordeste,Televendas,Plano Pro,1,123.41,0.05,0.541
+2026-06-18,Centro-Oeste,Loja online,Consultoria,5,3560.0,0.2,0.23
+2026-06-18,Nordeste,Parceiros,Plano Equipe,3,889.95,0.15,0.395
+2026-06-19,Norte,Loja fisica,Plano Pro,9,993.74,0.15,0.426
+2026-06-19,Nordeste,Loja fisica,Modulo Extra,2,50.83,0.15,0.552
+2026-06-19,Sul,Parceiros,Modulo Extra,4,101.66,0.15,0.564
+2026-06-19,Sudeste,Loja online,Plano Equipe,3,837.6,0.2,0.316
+2026-06-20,Nordeste,Loja online,Modulo Extra,8,239.2,0,0.66
+2026-06-20,Sudeste,Parceiros,Plano Basico,6,269.46,0.1,0.546
+2026-06-20,Sudeste,Loja online,Plano Pro,5,649.5,0,0.58
+2026-06-21,Sudeste,Televendas,Plano Basico,4,159.68,0.2,0.457
+2026-06-21,Centro-Oeste,Televendas,Consultoria,3,2403.0,0.1,0.311
+2026-06-21,Sudeste,Loja online,Consultoria,11,7832.0,0.2,0.217
+2026-06-22,Sul,Loja fisica,Consultoria,5,4227.5,0.05,0.343
+2026-06-22,Centro-Oeste,Loja online,Consultoria,6,5340.0,0,0.409
+2026-06-22,Sudeste,Loja online,Plano Basico,10,499.0,0,0.614
+2026-06-22,Sudeste,Televendas,Plano Equipe,12,3769.2,0.1,0.353
+2026-06-22,Sul,Loja online,Plano Pro,7,772.91,0.15,0.441
+2026-06-22,Norte,Loja fisica,Plano Pro,6,701.46,0.1,0.495
+2026-06-22,Centro-Oeste,Loja fisica,Consultoria,3,2136.0,0.2,0.169
+2026-06-23,Nordeste,Parceiros,Consultoria,3,2136.0,0.2,0.171
+2026-06-24,Centro-Oeste,Loja fisica,Plano Pro,4,493.62,0.05,0.529
+2026-06-24,Norte,Televendas,Plano Equipe,1,349.0,0,0.462
+2026-06-24,Norte,Loja fisica,Plano Equipe,1,279.2,0.2,0.311
+2026-06-24,Norte,Loja fisica,Plano Pro,7,772.91,0.15,0.383
+2026-06-24,Centro-Oeste,Loja online,Plano Basico,3,119.76,0.2,0.5
+2026-06-24,Nordeste,Televendas,Plano Basico,2,89.82,0.1,0.574
+2026-06-24,Sul,Loja fisica,Plano Equipe,1,279.2,0.2,0.305
+2026-06-25,Sul,Televendas,Plano Pro,3,331.25,0.15,0.438
+2026-06-25,Nordeste,Loja fisica,Plano Equipe,9,2669.85,0.15,0.35
+2026-06-25,Nordeste,Loja fisica,Modulo Extra,1,25.41,0.15,0.583
+2026-06-26,Sul,Loja fisica,Plano Equipe,4,1256.4,0.1,0.426
+2026-06-26,Norte,Loja fisica,Consultoria,4,3204.0,0.1,0.264
+2026-06-26,Norte,Televendas,Modulo Extra,2,47.84,0.2,0.538
+2026-06-27,Centro-Oeste,Parceiros,Plano Basico,7,261.98,0.25,0.411
+2026-06-28,Sudeste,Loja fisica,Plano Equipe,15,4449.75,0.15,0.386
+2026-06-28,Sudeste,Televendas,Plano Basico,7,296.91,0.15,0.478
+2026-06-28,Sudeste,Loja online,Plano Equipe,7,2198.7,0.1,0.403
+2026-06-28,Norte,Loja fisica,Plano Basico,3,142.21,0.05,0.595
+2026-06-28,Centro-Oeste,Televendas,Modulo Extra,3,80.73,0.1,0.661
+2026-06-29,Sudeste,Loja online,Plano Pro,9,993.74,0.15,0.447
+2026-06-29,Nordeste,Televendas,Plano Equipe,4,1396.0,0,0.497
+2026-06-30,Sudeste,Loja online,Modulo Extra,4,119.6,0,0.66
+2026-06-30,Sul,Parceiros,Plano Equipe,5,1308.75,0.25,0.241
+2026-07-01,Centro-Oeste,Parceiros,Consultoria,3,2403.0,0.1,0.345
+2026-07-01,Sul,Parceiros,Consultoria,1,712.0,0.2,0.188
+2026-07-01,Sudeste,Televendas,Plano Equipe,4,1116.8,0.2,0.295
+2026-07-02,Sudeste,Loja online,Plano Basico,3,142.21,0.05,0.639
+2026-07-02,Sul,Parceiros,Plano Equipe,1,331.55,0.05,0.411
+2026-07-02,Centro-Oeste,Loja online,Plano Basico,5,249.5,0,0.64
+2026-07-03,Nordeste,Loja online,Plano Pro,1,123.41,0.05,0.521
+2026-07-03,Sul,Loja fisica,Plano Basico,12,479.04,0.2,0.481
+2026-07-03,Norte,Loja fisica,Plano Equipe,1,296.65,0.15,0.339
+2026-07-03,Sudeste,Televendas,Consultoria,1,712.0,0.2,0.251
+2026-07-03,Sudeste,Loja fisica,Plano Basico,7,279.44,0.2,0.486
+2026-07-04,Centro-Oeste,Parceiros,Plano Basico,5,237.02,0.05,0.615
+2026-07-06,Sul,Parceiros,Consultoria,6,4539.0,0.15,0.295
+2026-07-06,Nordeste,Parceiros,Modulo Extra,3,85.21,0.05,0.671
+2026-07-06,Sul,Loja fisica,Modulo Extra,5,134.55,0.1,0.628
+2026-07-06,Sul,Loja fisica,Plano Equipe,3,942.3,0.1,0.441
+2026-07-06,Norte,Parceiros,Consultoria,7,4984.0,0.2,0.205
+2026-07-07,Nordeste,Loja fisica,Plano Basico,4,199.6,0,0.687
+2026-07-07,Sudeste,Parceiros,Plano Equipe,8,2652.4,0.05,0.454
+2026-07-08,Sul,Parceiros,Plano Equipe,8,2512.8,0.1,0.398
+2026-07-08,Nordeste,Televendas,Consultoria,2,1691.0,0.05,0.304
+2026-07-09,Centro-Oeste,Parceiros,Plano Basico,5,224.55,0.1,0.555
+2026-07-09,Sudeste,Televendas,Plano Equipe,3,837.6,0.2,0.304
+2026-07-10,Sul,Televendas,Modulo Extra,2,47.84,0.2,0.581
+2026-07-10,Centro-Oeste,Loja fisica,Modulo Extra,3,76.24,0.15,0.575
+2026-07-10,Norte,Loja online,Plano Basico,4,199.6,0,0.586
+2026-07-10,Norte,Parceiros,Plano Pro,1,123.41,0.05,0.504
+2026-07-10,Norte,Loja online,Plano Pro,3,350.73,0.1,0.518
+2026-07-10,Centro-Oeste,Loja fisica,Plano Basico,4,179.64,0.1,0.526
+2026-07-11,Centro-Oeste,Loja fisica,Plano Equipe,10,3490.0,0,0.482
+2026-07-12,Sul,Parceiros,Modulo Extra,3,80.73,0.1,0.636
+2026-07-12,Norte,Loja fisica,Consultoria,6,5340.0,0,0.428
+2026-07-14,Sudeste,Loja fisica,Plano Pro,7,909.3,0,0.561
+2026-07-14,Sudeste,Televendas,Plano Basico,1,42.41,0.15,0.481
+2026-07-15,Sudeste,Televendas,Consultoria,4,3382.0,0.05,0.323
+2026-07-16,Centro-Oeste,Loja online,Plano Basico,3,149.7,0,0.633
+2026-07-17,Nordeste,Loja online,Plano Pro,7,727.44,0.2,0.443
+2026-07-17,Centro-Oeste,Loja fisica,Consultoria,5,3782.5,0.15,0.197
+2026-07-18,Sudeste,Parceiros,Plano Pro,10,1234.05,0.05,0.561
+2026-07-19,Sudeste,Loja fisica,Modulo Extra,13,388.7,0,0.653
+2026-07-19,Nordeste,Televendas,Consultoria,1,756.5,0.15,0.229
+2026-07-19,Sudeste,Loja online,Consultoria,16,11392.0,0.2,0.256
+2026-07-20,Centro-Oeste,Loja fisica,Plano Pro,6,701.46,0.1,0.515
+2026-07-20,Sul,Parceiros,Plano Pro,5,519.6,0.2,0.36
+2026-07-20,Sul,Loja online,Plano Basico,2,99.8,0,0.616
+2026-07-20,Centro-Oeste,Parceiros,Plano Basico,4,169.66,0.15,0.531
+2026-07-21,Sudeste,Televendas,Plano Basico,6,284.43,0.05,0.626
+2026-07-21,Sudeste,Loja fisica,Consultoria,7,5607.0,0.1,0.296
+2026-07-21,Norte,Televendas,Plano Equipe,2,663.1,0.05,0.402
+2026-07-21,Nordeste,Televendas,Plano Equipe,4,1396.0,0,0.494
+2026-07-22,Nordeste,Parceiros,Plano Basico,1,37.42,0.25,0.427
+2026-07-22,Norte,Loja online,Consultoria,6,5340.0,0,0.41
+2026-07-22,Centro-Oeste,Loja online,Modulo Extra,1,25.41,0.15,0.567
+2026-07-24,Norte,Parceiros,Plano Pro,3,292.28,0.25,0.359
+2026-07-24,Sudeste,Loja online,Plano Basico,6,254.49,0.15,0.486
+2026-07-24,Centro-Oeste,Televendas,Plano Pro,3,389.7,0,0.533
+2026-07-24,Sul,Loja fisica,Modulo Extra,9,228.73,0.15,0.581
+2026-07-24,Norte,Loja online,Plano Equipe,3,1047.0,0,0.505
+2026-07-25,Sul,Loja online,Plano Pro,7,818.37,0.1,0.487
+2026-07-25,Sul,Loja online,Consultoria,5,3782.5,0.15,0.301
+2026-07-25,Sudeste,Loja fisica,Consultoria,8,6764.0,0.05,0.351
+2026-07-25,Centro-Oeste,Televendas,Plano Pro,4,493.62,0.05,0.521
+2026-07-25,Sul,Televendas,Plano Pro,3,370.22,0.05,0.554
+2026-07-26,Nordeste,Loja online,Plano Equipe,9,2983.95,0.05,0.424
+2026-07-26,Nordeste,Loja fisica,Modulo Extra,1,23.92,0.2,0.514
+2026-07-27,Sudeste,Loja fisica,Consultoria,4,3560.0,0,0.365
+2026-07-27,Norte,Parceiros,Modulo Extra,4,113.62,0.05,0.672
+2026-07-28,Nordeste,Parceiros,Plano Basico,4,159.68,0.2,0.419
+2026-07-28,Norte,Televendas,Plano Basico,1,39.92,0.2,0.436
+2026-07-28,Sul,Parceiros,Plano Basico,4,149.7,0.25,0.413
+2026-07-28,Norte,Loja fisica,Plano Equipe,9,3141.0,0,0.466
+2026-07-29,Sul,Loja fisica,Plano Pro,13,1688.7,0,0.589
+2026-07-29,Nordeste,Parceiros,Consultoria,4,3382.0,0.05,0.329
+2026-07-29,Norte,Televendas,Plano Pro,1,116.91,0.1,0.454
+2026-07-29,Nordeste,Televendas,Modulo Extra,7,209.3,0,0.679
+2026-07-29,Norte,Parceiros,Consultoria,3,2536.5,0.05,0.321
+2026-07-29,Norte,Televendas,Plano Pro,4,519.6,0,0.545
+2026-07-30,Nordeste,Parceiros,Plano Equipe,1,331.55,0.05,0.47
+2026-07-30,Sul,Loja online,Plano Basico,4,189.62,0.05,0.572
+2026-07-30,Sul,Televendas,Modulo Extra,2,59.8,0,0.768
+2026-07-30,Nordeste,Loja fisica,Plano Equipe,11,3839.0,0,0.486
+2026-07-30,Nordeste,Loja online,Plano Pro,9,993.74,0.15,0.42
+2026-07-30,Norte,Loja online,Plano Equipe,4,1396.0,0,0.499
+2026-07-30,Sudeste,Parceiros,Plano Pro,7,681.98,0.25,0.351
+2026-07-30,Centro-Oeste,Loja fisica,Consultoria,9,7609.5,0.05,0.312
+2026-07-30,Norte,Televendas,Modulo Extra,1,25.41,0.15,0.619
+2026-07-30,Sudeste,Televendas,Modulo Extra,3,89.7,0,0.691
+2026-07-31,Nordeste,Loja online,Consultoria,1,756.5,0.15,0.25
+2026-07-31,Sudeste,Parceiros,Plano Basico,2,79.84,0.2,0.487
+2026-07-31,Norte,Loja fisica,Plano Basico,1,39.92,0.2,0.412
+2026-07-31,Sul,Parceiros,Consultoria,7,5918.5,0.05,0.307
+2026-07-31,Centro-Oeste,Loja fisica,Modulo Extra,7,167.44,0.2,0.558
+2026-08-01,Sul,Loja online,Plano Basico,3,119.76,0.2,0.443
+2026-08-01,Norte,Parceiros,Plano Pro,3,370.22,0.05,0.5
+2026-08-01,Sudeste,Parceiros,Modulo Extra,6,161.46,0.1,0.56
+2026-08-01,Sudeste,Loja online,Modulo Extra,10,269.1,0.1,0.631
+2026-08-02,Norte,Loja online,Plano Basico,7,296.91,0.15,0.493
+2026-08-02,Sul,Parceiros,Consultoria,3,2536.5,0.05,0.32
+2026-08-02,Sul,Loja online,Plano Basico,7,349.3,0,0.642
+2026-08-03,Centro-Oeste,Parceiros,Modulo Extra,6,170.43,0.05,0.7
+2026-08-03,Centro-Oeste,Loja online,Plano Basico,7,349.3,0,0.64
+2026-08-03,Sudeste,Parceiros,Plano Equipe,11,3647.05,0.05,0.437
+2026-08-03,Sul,Loja fisica,Plano Basico,5,249.5,0,0.638
+2026-08-04,Sudeste,Loja fisica,Plano Pro,9,1169.1,0,0.599
+2026-08-04,Nordeste,Loja fisica,Modulo Extra,10,299.0,0,0.69
+2026-08-04,Nordeste,Televendas,Plano Equipe,2,698.0,0,0.503
+2026-08-04,Nordeste,Loja fisica,Plano Equipe,7,2443.0,0,0.478
+2026-08-04,Norte,Loja online,Consultoria,8,5696.0,0.2,0.224
+2026-08-04,Nordeste,Televendas,Modulo Extra,3,85.21,0.05,0.689
+2026-08-04,Sudeste,Loja online,Modulo Extra,8,239.2,0,0.708
+2026-08-05,Norte,Loja online,Plano Basico,2,84.83,0.15,0.523
+2026-08-05,Norte,Parceiros,Modulo Extra,1,25.41,0.15,0.634
+2026-08-05,Sudeste,Televendas,Plano Pro,2,259.8,0,0.487
+2026-08-05,Norte,Parceiros,Plano Pro,1,123.41,0.05,0.519
+2026-08-06,Sul,Televendas,Modulo Extra,2,47.84,0.2,0.536
+2026-08-06,Sudeste,Televendas,Plano Equipe,3,837.6,0.2,0.341
+2026-08-06,Sul,Loja online,Modulo Extra,10,299.0,0,0.662
+2026-08-07,Sul,Loja fisica,Modulo Extra,10,299.0,0,0.696
+2026-08-07,Sul,Loja fisica,Modulo Extra,4,119.6,0,0.695
+2026-08-08,Sudeste,Loja fisica,Plano Equipe,10,2966.5,0.15,0.344
+2026-08-08,Norte,Televendas,Consultoria,2,1602.0,0.1,0.291
+2026-08-08,Sul,Televendas,Modulo Extra,5,119.6,0.2,0.497
+2026-08-10,Centro-Oeste,Parceiros,Plano Pro,3,370.22,0.05,0.475
+2026-08-10,Sul,Parceiros,Plano Pro,9,1110.64,0.05,0.506
+2026-08-11,Sudeste,Loja fisica,Modulo Extra,5,119.6,0.2,0.529
+2026-08-11,Nordeste,Parceiros,Plano Basico,3,119.76,0.2,0.458
+2026-08-11,Sul,Parceiros,Modulo Extra,2,50.83,0.15,0.538
+2026-08-11,Centro-Oeste,Loja online,Plano Pro,5,519.6,0.2,0.41
+2026-08-12,Sul,Parceiros,Plano Pro,2,207.84,0.2,0.392
+2026-08-12,Nordeste,Televendas,Consultoria,4,3204.0,0.1,0.265
+2026-08-13,Nordeste,Televendas,Plano Equipe,5,1745.0,0,0.476
+2026-08-13,Centro-Oeste,Televendas,Consultoria,2,1602.0,0.1,0.281
+2026-08-14,Norte,Televendas,Plano Basico,3,149.7,0,0.587
+2026-08-14,Sudeste,Televendas,Consultoria,3,2136.0,0.2,0.239
+2026-08-14,Norte,Televendas,Consultoria,1,890.0,0,0.382
+2026-08-14,Norte,Televendas,Plano Pro,1,116.91,0.1,0.491
+2026-08-14,Sul,Loja fisica,Plano Basico,4,159.68,0.2,0.455
+2026-08-15,Sul,Parceiros,Plano Basico,5,199.6,0.2,0.463
+2026-08-15,Sudeste,Loja fisica,Consultoria,11,8811.0,0.1,0.254
+2026-08-15,Nordeste,Loja fisica,Consultoria,3,2670.0,0,0.369
+2026-08-15,Sudeste,Loja fisica,Modulo Extra,7,177.9,0.15,0.569
+2026-08-15,Sul,Parceiros,Consultoria,7,5918.5,0.05,0.36
+2026-08-16,Norte,Parceiros,Plano Equipe,1,331.55,0.05,0.433
+2026-08-16,Sudeste,Televendas,Modulo Extra,1,29.9,0,0.721
+2026-08-16,Norte,Parceiros,Modulo Extra,2,44.85,0.25,0.483
+2026-08-17,Sul,Loja online,Consultoria,3,2403.0,0.1,0.304
+2026-08-17,Centro-Oeste,Parceiros,Plano Pro,1,110.42,0.15,0.456
+2026-08-17,Norte,Loja fisica,Modulo Extra,6,152.49,0.15,0.526
+2026-08-17,Nordeste,Parceiros,Plano Pro,5,617.02,0.05,0.497
+2026-08-17,Centro-Oeste,Loja online,Plano Equipe,5,1570.5,0.1,0.439
+2026-08-17,Sul,Televendas,Modulo Extra,4,119.6,0,0.688
+2026-08-18,Centro-Oeste,Parceiros,Plano Basico,9,426.64,0.05,0.581
+2026-08-18,Sudeste,Loja online,Plano Equipe,11,3647.05,0.05,0.398
+2026-08-19,Sudeste,Loja online,Plano Equipe,1,349.0,0,0.528
+2026-08-19,Centro-Oeste,Loja online,Consultoria,4,3560.0,0,0.374
+2026-08-19,Nordeste,Televendas,Plano Pro,3,331.25,0.15,0.433
+2026-08-19,Norte,Loja online,Plano Basico,2,99.8,0,0.664
+2026-08-20,Sul,Loja online,Plano Basico,7,331.83,0.05,0.614
+2026-08-20,Norte,Loja online,Modulo Extra,4,113.62,0.05,0.615
+2026-08-20,Centro-Oeste,Televendas,Modulo Extra,2,53.82,0.1,0.665
+2026-08-20,Nordeste,Parceiros,Plano Pro,2,207.84,0.2,0.371
+2026-08-20,Sudeste,Parceiros,Plano Basico,5,224.55,0.1,0.525
+2026-08-20,Norte,Loja fisica,Modulo Extra,4,119.6,0,0.647
+2026-08-21,Sul,Televendas,Plano Pro,2,246.81,0.05,0.558
+2026-08-22,Norte,Televendas,Plano Basico,3,119.76,0.2,0.494
+2026-08-23,Norte,Televendas,Modulo Extra,2,56.81,0.05,0.657
+2026-08-23,Sudeste,Televendas,Plano Equipe,1,279.2,0.2,0.34
+2026-08-23,Nordeste,Televendas,Consultoria,2,1780.0,0,0.403
+2026-08-23,Centro-Oeste,Loja online,Modulo Extra,7,188.37,0.1,0.611
+2026-08-24,Nordeste,Loja fisica,Modulo Extra,12,358.8,0,0.689
+2026-08-24,Norte,Loja fisica,Plano Equipe,9,2512.8,0.2,0.342
+2026-08-24,Nordeste,Televendas,Plano Basico,1,44.91,0.1,0.552
+2026-08-25,Centro-Oeste,Loja online,Plano Basico,6,284.43,0.05,0.563
+2026-08-25,Centro-Oeste,Parceiros,Plano Basico,3,127.24,0.15,0.533
+2026-08-25,Sudeste,Televendas,Plano Pro,1,103.92,0.2,0.385
+2026-08-26,Sudeste,Loja fisica,Plano Pro,9,1169.1,0,0.532
+2026-08-26,Centro-Oeste,Televendas,Plano Equipe,1,331.55,0.05,0.452
+2026-08-26,Sudeste,Parceiros,Modulo Extra,2,56.81,0.05,0.666
+2026-08-27,Norte,Loja fisica,Plano Equipe,4,1256.4,0.1,0.34
+2026-08-28,Sudeste,Televendas,Modulo Extra,6,152.49,0.15,0.588
+2026-08-28,Sudeste,Parceiros,Plano Pro,6,740.43,0.05,0.5
+2026-08-28,Nordeste,Loja fisica,Modulo Extra,5,127.08,0.15,0.591
+2026-08-28,Centro-Oeste,Loja online,Plano Pro,4,519.6,0,0.541
+2026-08-28,Norte,Loja fisica,Plano Pro,8,1039.2,0,0.582
+2026-08-28,Centro-Oeste,Parceiros,Modulo Extra,1,26.91,0.1,0.584
+2026-08-30,Norte,Loja online,Plano Pro,6,740.43,0.05,0.465
+2026-08-30,Norte,Loja fisica,Modulo Extra,1,23.92,0.2,0.546
+2026-08-30,Centro-Oeste,Televendas,Plano Equipe,1,349.0,0,0.429
+2026-08-30,Nordeste,Loja fisica,Consultoria,3,2403.0,0.1,0.316
+2026-08-30,Centro-Oeste,Loja online,Plano Equipe,3,1047.0,0,0.459
+2026-08-31,Sul,Televendas,Plano Pro,3,389.7,0,0.553
+2026-08-31,Centro-Oeste,Loja online,Plano Pro,3,389.7,0,0.559
+2026-09-01,Nordeste,Loja online,Plano Equipe,6,1884.6,0.1,0.362
+2026-09-01,Norte,Televendas,Modulo Extra,3,71.76,0.2,0.52
+2026-09-02,Centro-Oeste,Loja fisica,Plano Basico,10,399.2,0.2,0.486
+2026-09-02,Sudeste,Loja online,Plano Basico,4,189.62,0.05,0.579
+2026-09-02,Sul,Televendas,Plano Pro,6,701.46,0.1,0.502
+2026-09-02,Sudeste,Loja fisica,Plano Basico,6,239.52,0.2,0.473
+2026-09-02,Sul,Parceiros,Plano Basico,9,426.64,0.05,0.629
+2026-09-02,Centro-Oeste,Loja online,Consultoria,3,2403.0,0.1,0.271
+2026-09-02,Norte,Loja fisica,Plano Basico,3,127.24,0.15,0.439
+2026-09-03,Nordeste,Loja online,Plano Pro,9,1110.64,0.05,0.493
+2026-09-03,Norte,Televendas,Plano Pro,1,103.92,0.2,0.347
+2026-09-03,Nordeste,Loja online,Modulo Extra,4,119.6,0,0.693
+2026-09-03,Nordeste,Televendas,Plano Pro,3,389.7,0,0.567
+2026-09-04,Centro-Oeste,Loja online,Modulo Extra,7,177.9,0.15,0.554
+2026-09-04,Sudeste,Loja fisica,Modulo Extra,10,299.0,0,0.71
+2026-09-04,Centro-Oeste,Televendas,Plano Equipe,3,889.95,0.15,0.361
+2026-09-04,Sul,Televendas,Consultoria,2,1691.0,0.05,0.379
+2026-09-04,Norte,Loja fisica,Plano Equipe,5,1570.5,0.1,0.383
+2026-09-04,Sul,Televendas,Plano Equipe,3,1047.0,0,0.497
+2026-09-04,Norte,Televendas,Plano Equipe,1,349.0,0,0.549
+2026-09-05,Sudeste,Loja online,Consultoria,2,1780.0,0,0.33
+2026-09-05,Sudeste,Parceiros,Modulo Extra,11,263.12,0.2,0.573
+2026-09-05,Sul,Televendas,Modulo Extra,5,127.08,0.15,0.564
+2026-09-05,Nordeste,Televendas,Plano Pro,7,909.3,0,0.556
+2026-09-05,Norte,Televendas,Consultoria,3,2536.5,0.05,0.32
+2026-09-05,Sudeste,Loja online,Plano Basico,16,798.4,0,0.663
+2026-09-05,Norte,Loja online,Plano Basico,1,49.9,0,0.623
+2026-09-05,Sudeste,Loja fisica,Consultoria,9,7609.5,0.05,0.331
+2026-09-06,Nordeste,Parceiros,Modulo Extra,2,53.82,0.1,0.627
+2026-09-06,Sudeste,Parceiros,Plano Basico,3,142.21,0.05,0.637
+2026-09-07,Sul,Loja online,Plano Pro,8,883.32,0.15,0.448
+2026-09-07,Norte,Parceiros,Plano Equipe,2,523.5,0.25,0.277
+2026-09-07,Centro-Oeste,Televendas,Consultoria,4,3560.0,0,0.413
+2026-09-08,Nordeste,Televendas,Plano Equipe,3,837.6,0.2,0.312
+2026-09-08,Centro-Oeste,Parceiros,Plano Pro,2,233.82,0.1,0.458
+2026-09-08,Sudeste,Loja fisica,Modulo Extra,15,403.65,0.1,0.64
+2026-09-08,Sul,Parceiros,Modulo Extra,5,142.03,0.05,0.585
+2026-09-09,Sudeste,Parceiros,Modulo Extra,4,89.7,0.25,0.489
+2026-09-09,Sudeste,Parceiros,Plano Pro,8,831.36,0.2,0.354
+2026-09-09,Norte,Televendas,Plano Basico,3,134.73,0.1,0.562
+2026-09-09,Centro-Oeste,Loja online,Plano Basico,5,237.02,0.05,0.6
+2026-09-10,Norte,Loja online,Modulo Extra,8,227.24,0.05,0.659
+2026-09-10,Norte,Loja online,Plano Basico,5,249.5,0,0.686
+2026-09-10,Centro-Oeste,Loja online,Plano Basico,2,94.81,0.05,0.565
+2026-09-10,Nordeste,Parceiros,Plano Basico,4,149.7,0.25,0.424
+2026-09-11,Sudeste,Loja online,Consultoria,7,6230.0,0,0.447
+2026-09-11,Sul,Loja online,Modulo Extra,6,152.49,0.15,0.565
+2026-09-11,Nordeste,Loja fisica,Plano Basico,4,179.64,0.1,0.575
+2026-09-12,Sul,Loja online,Plano Pro,8,883.32,0.15,0.408
+2026-09-12,Sul,Loja fisica,Plano Pro,12,1402.92,0.1,0.511
+2026-09-12,Nordeste,Televendas,Modulo Extra,3,80.73,0.1,0.646
+2026-09-12,Norte,Parceiros,Plano Equipe,1,279.2,0.2,0.32
+2026-09-12,Norte,Loja online,Plano Pro,4,519.6,0,0.536
+2026-09-13,Sudeste,Parceiros,Plano Basico,7,331.83,0.05,0.556
+2026-09-13,Sudeste,Loja online,Plano Pro,1,116.91,0.1,0.493
+2026-09-14,Nordeste,Loja fisica,Plano Equipe,5,1396.0,0.2,0.373
+2026-09-14,Nordeste,Loja fisica,Consultoria,7,6230.0,0,0.404
+2026-09-14,Nordeste,Loja fisica,Plano Pro,7,909.3,0,0.544
+2026-09-14,Sul,Televendas,Plano Basico,1,44.91,0.1,0.537
+2026-09-15,Sudeste,Televendas,Consultoria,4,3204.0,0.1,0.31
+2026-09-16,Centro-Oeste,Televendas,Modulo Extra,3,89.7,0,0.677
+2026-09-16,Sudeste,Parceiros,Modulo Extra,7,177.9,0.15,0.507
+2026-09-16,Norte,Parceiros,Plano Pro,2,233.82,0.1,0.488
+2026-09-16,Sul,Loja online,Plano Basico,5,224.55,0.1,0.527
+2026-09-16,Nordeste,Parceiros,Plano Pro,3,370.22,0.05,0.502
+2026-09-17,Sudeste,Televendas,Consultoria,4,3560.0,0,0.41
+2026-09-17,Nordeste,Parceiros,Modulo Extra,7,198.83,0.05,0.654
+2026-09-18,Nordeste,Parceiros,Modulo Extra,2,56.81,0.05,0.626
+2026-09-18,Nordeste,Parceiros,Consultoria,7,4672.5,0.25,0.156
+2026-09-18,Nordeste,Loja fisica,Consultoria,6,5340.0,0,0.4
+2026-09-18,Sudeste,Parceiros,Plano Equipe,7,2198.7,0.1,0.413
+2026-09-18,Centro-Oeste,Loja online,Consultoria,9,6408.0,0.2,0.189
+2026-09-18,Centro-Oeste,Loja online,Plano Equipe,2,698.0,0,0.489
+2026-09-19,Sudeste,Loja online,Plano Basico,1,39.92,0.2,0.434
+2026-09-19,Centro-Oeste,Loja online,Plano Basico,2,99.8,0,0.569
+2026-09-19,Nordeste,Loja fisica,Plano Basico,9,449.1,0,0.624
+2026-09-20,Nordeste,Loja online,Plano Pro,1,110.42,0.15,0.428
+2026-09-20,Norte,Loja fisica,Modulo Extra,4,119.6,0,0.685
+2026-09-20,Norte,Loja fisica,Plano Basico,1,49.9,0,0.631
+2026-09-20,Nordeste,Loja online,Modulo Extra,1,25.41,0.15,0.544
+2026-09-20,Nordeste,Loja online,Plano Equipe,1,349.0,0,0.446
+2026-09-21,Sul,Loja online,Plano Pro,9,1169.1,0,0.571
+2026-09-21,Sul,Parceiros,Plano Basico,10,474.05,0.05,0.554
+2026-09-21,Norte,Loja fisica,Consultoria,6,4806.0,0.1,0.351
+2026-09-21,Centro-Oeste,Loja online,Plano Pro,3,350.73,0.1,0.518
+2026-09-22,Centro-Oeste,Televendas,Consultoria,2,1424.0,0.2,0.158
+2026-09-22,Norte,Loja online,Plano Equipe,7,2443.0,0,0.467
+2026-09-22,Sul,Parceiros,Consultoria,6,4005.0,0.25,0.177
+2026-09-23,Sudeste,Parceiros,Plano Basico,2,74.85,0.25,0.41
+2026-09-23,Sul,Televendas,Plano Equipe,5,1396.0,0.2,0.328
+2026-09-23,Nordeste,Parceiros,Plano Pro,2,220.83,0.15,0.431
+2026-09-23,Nordeste,Loja fisica,Plano Pro,8,1039.2,0,0.592
+2026-09-23,Sul,Loja online,Plano Equipe,1,331.55,0.05,0.486
+2026-09-24,Sul,Loja fisica,Plano Pro,10,1299.0,0,0.542
+2026-09-24,Norte,Loja fisica,Plano Equipe,2,663.1,0.05,0.416
+2026-09-24,Nordeste,Parceiros,Modulo Extra,3,85.21,0.05,0.725
+2026-09-25,Sul,Parceiros,Plano Equipe,5,1396.0,0.2,0.263
+2026-09-25,Sul,Televendas,Plano Equipe,3,889.95,0.15,0.347
+2026-09-25,Sul,Parceiros,Plano Basico,1,44.91,0.1,0.525
+2026-09-25,Norte,Loja fisica,Modulo Extra,4,95.68,0.2,0.541
+2026-09-25,Centro-Oeste,Loja fisica,Modulo Extra,8,239.2,0,0.661
+2026-09-26,Sudeste,Parceiros,Consultoria,7,4984.0,0.2,0.201
+2026-09-26,Sudeste,Parceiros,Plano Pro,5,584.55,0.1,0.49
+2026-09-26,Norte,Loja online,Modulo Extra,3,80.73,0.1,0.581
+2026-09-27,Sul,Parceiros,Plano Pro,6,584.55,0.25,0.341
+2026-09-27,Sudeste,Televendas,Plano Pro,7,909.3,0,0.592
+2026-09-27,Sul,Loja online,Consultoria,9,8010.0,0,0.424
+2026-09-27,Sudeste,Loja fisica,Plano Equipe,13,4083.3,0.1,0.41
+2026-09-27,Sudeste,Loja fisica,Plano Pro,11,1214.57,0.15,0.443
+2026-09-27,Centro-Oeste,Loja fisica,Consultoria,2,1602.0,0.1,0.287
+2026-09-29,Sul,Parceiros,Consultoria,5,4227.5,0.05,0.312
+2026-09-29,Sudeste,Parceiros,Plano Basico,4,169.66,0.15,0.514
+2026-09-29,Norte,Parceiros,Plano Basico,7,279.44,0.2,0.45
+2026-09-29,Sudeste,Loja fisica,Modulo Extra,6,143.52,0.2,0.539
+2026-09-30,Sul,Parceiros,Plano Equipe,3,942.3,0.1,0.392
+2026-09-30,Sudeste,Loja fisica,Plano Basico,6,299.4,0,0.61
+2026-09-30,Centro-Oeste,Parceiros,Plano Basico,4,149.7,0.25,0.444
+2026-09-30,Sudeste,Televendas,Plano Pro,3,331.25,0.15,0.473
+2026-10-01,Nordeste,Loja online,Consultoria,3,2536.5,0.05,0.364
+2026-10-01,Nordeste,Loja online,Modulo Extra,2,59.8,0,0.681
+2026-10-01,Sudeste,Televendas,Plano Pro,4,467.64,0.1,0.434
+2026-10-01,Nordeste,Loja fisica,Consultoria,1,845.5,0.05,0.344
+2026-10-01,Sul,Parceiros,Consultoria,3,2269.5,0.15,0.242
+2026-10-02,Sudeste,Loja fisica,Plano Basico,5,212.07,0.15,0.506
+2026-10-02,Norte,Loja fisica,Modulo Extra,7,177.9,0.15,0.584
+2026-10-02,Sul,Televendas,Plano Equipe,4,1396.0,0,0.463
+2026-10-03,Sudeste,Parceiros,Plano Equipe,2,663.1,0.05,0.485
+2026-10-03,Sudeste,Parceiros,Plano Pro,5,584.55,0.1,0.452
+2026-10-03,Nordeste,Loja online,Consultoria,8,6764.0,0.05,0.383
+2026-10-04,Nordeste,Loja online,Consultoria,9,6408.0,0.2,0.24
+2026-10-04,Centro-Oeste,Loja fisica,Plano Equipe,8,2512.8,0.1,0.412
+2026-10-05,Sudeste,Loja online,Plano Basico,9,381.73,0.15,0.494
+2026-10-05,Centro-Oeste,Loja online,Consultoria,6,4272.0,0.2,0.201
+2026-10-05,Sul,Loja fisica,Consultoria,1,801.0,0.1,0.267
+2026-10-05,Sul,Parceiros,Plano Basico,7,331.83,0.05,0.575
+2026-10-05,Sudeste,Loja fisica,Plano Pro,5,649.5,0,0.562
+2026-10-06,Centro-Oeste,Loja fisica,Consultoria,4,3560.0,0,0.347
+2026-10-06,Norte,Loja online,Consultoria,2,1780.0,0,0.366
+2026-10-06,Centro-Oeste,Parceiros,Consultoria,2,1602.0,0.1,0.293
+2026-10-06,Centro-Oeste,Televendas,Plano Basico,2,94.81,0.05,0.534
+2026-10-06,Norte,Televendas,Plano Equipe,2,593.3,0.15,0.377
+2026-10-06,Centro-Oeste,Loja fisica,Plano Basico,3,119.76,0.2,0.49
+2026-10-06,Norte,Loja fisica,Plano Basico,4,199.6,0,0.599
+2026-10-06,Norte,Televendas,Consultoria,2,1780.0,0,0.408
+2026-10-06,Sudeste,Televendas,Consultoria,6,4272.0,0.2,0.202
+2026-10-06,Norte,Parceiros,Plano Equipe,5,1570.5,0.1,0.407
+2026-10-06,Sul,Loja online,Plano Basico,9,449.1,0,0.657
+2026-10-07,Centro-Oeste,Televendas,Plano Equipe,1,331.55,0.05,0.367
+2026-10-07,Norte,Televendas,Plano Pro,1,129.9,0,0.522
+2026-10-07,Norte,Televendas,Consultoria,2,1780.0,0,0.417
+2026-10-07,Norte,Loja online,Plano Basico,2,99.8,0,0.638
+2026-10-07,Sul,Loja fisica,Plano Basico,6,299.4,0,0.619
+2026-10-08,Sudeste,Televendas,Consultoria,3,2670.0,0,0.401
+2026-10-08,Nordeste,Loja fisica,Modulo Extra,3,89.7,0,0.72
+2026-10-08,Centro-Oeste,Loja fisica,Consultoria,3,2269.5,0.15,0.266
+2026-10-08,Norte,Parceiros,Consultoria,4,3026.0,0.15,0.321
+2026-10-08,Nordeste,Parceiros,Plano Pro,2,246.81,0.05,0.474
+2026-10-09,Norte,Loja online,Consultoria,2,1691.0,0.05,0.371
+2026-10-10,Nordeste,Parceiros,Modulo Extra,3,76.24,0.15,0.582
+2026-10-10,Centro-Oeste,Televendas,Consultoria,1,801.0,0.1,0.27
+2026-10-10,Centro-Oeste,Parceiros,Plano Basico,2,74.85,0.25,0.425
+2026-10-11,Centro-Oeste,Loja online,Plano Equipe,6,2094.0,0,0.49
+2026-10-11,Nordeste,Televendas,Modulo Extra,1,28.4,0.05,0.616
+2026-10-11,Sul,Parceiros,Consultoria,6,4272.0,0.2,0.261
+2026-10-11,Centro-Oeste,Parceiros,Consultoria,6,4806.0,0.1,0.33
+2026-10-12,Nordeste,Parceiros,Plano Pro,2,233.82,0.1,0.476
+2026-10-12,Nordeste,Loja fisica,Plano Pro,12,1247.04,0.2,0.351
+2026-10-12,Centro-Oeste,Televendas,Consultoria,1,845.5,0.05,0.328
+2026-10-12,Centro-Oeste,Parceiros,Plano Equipe,1,279.2,0.2,0.279
+2026-10-12,Sudeste,Loja online,Modulo Extra,3,85.21,0.05,0.678
+2026-10-12,Centro-Oeste,Loja online,Plano Basico,8,319.36,0.2,0.459
+2026-10-12,Norte,Parceiros,Plano Pro,3,370.22,0.05,0.579
+2026-10-13,Sudeste,Parceiros,Consultoria,6,4806.0,0.1,0.36
+2026-10-13,Sudeste,Loja online,Plano Basico,8,359.28,0.1,0.618
+2026-10-13,Nordeste,Televendas,Plano Basico,4,179.64,0.1,0.499
+2026-10-13,Centro-Oeste,Loja fisica,Modulo Extra,6,170.43,0.05,0.728
+2026-10-13,Nordeste,Loja online,Plano Basico,4,199.6,0,0.607
+2026-10-14,Centro-Oeste,Televendas,Modulo Extra,5,149.5,0,0.726
+2026-10-14,Nordeste,Parceiros,Consultoria,4,3382.0,0.05,0.376
+2026-10-14,Sudeste,Loja fisica,Modulo Extra,6,161.46,0.1,0.574
+2026-10-14,Norte,Parceiros,Plano Equipe,1,331.55,0.05,0.45
+2026-10-14,Norte,Loja online,Plano Pro,3,370.22,0.05,0.468
+2026-10-15,Sudeste,Loja online,Consultoria,8,6052.0,0.15,0.245
+2026-10-15,Sudeste,Parceiros,Plano Basico,10,424.15,0.15,0.523
+2026-10-16,Norte,Parceiros,Modulo Extra,5,134.55,0.1,0.656
+2026-10-16,Centro-Oeste,Parceiros,Plano Basico,2,79.84,0.2,0.475
+2026-10-16,Norte,Loja online,Plano Basico,3,149.7,0,0.642
+2026-10-16,Nordeste,Loja fisica,Consultoria,9,8010.0,0,0.363
+2026-10-16,Sudeste,Loja fisica,Modulo Extra,8,215.28,0.1,0.638
+2026-10-16,Centro-Oeste,Televendas,Consultoria,1,756.5,0.15,0.304
+2026-10-16,Centro-Oeste,Parceiros,Plano Basico,5,187.12,0.25,0.385
+2026-10-16,Centro-Oeste,Televendas,Plano Equipe,1,349.0,0,0.472
+2026-10-16,Norte,Loja fisica,Plano Basico,5,249.5,0,0.677
+2026-10-17,Sul,Loja fisica,Plano Equipe,2,698.0,0,0.424
+2026-10-17,Sudeste,Televendas,Plano Equipe,2,593.3,0.15,0.382
+2026-10-18,Norte,Loja online,Plano Equipe,6,1675.2,0.2,0.273
+2026-10-18,Sudeste,Parceiros,Plano Pro,5,552.07,0.15,0.385
+2026-10-19,Sul,Televendas,Plano Pro,5,519.6,0.2,0.404
+2026-10-19,Nordeste,Televendas,Plano Basico,2,99.8,0,0.619
+2026-10-19,Centro-Oeste,Loja fisica,Plano Equipe,10,3141.0,0.1,0.448
+2026-10-19,Centro-Oeste,Loja online,Plano Basico,4,169.66,0.15,0.462
+2026-10-19,Sudeste,Loja online,Modulo Extra,3,76.24,0.15,0.567
+2026-10-19,Centro-Oeste,Loja fisica,Plano Equipe,2,558.4,0.2,0.321
+2026-10-20,Nordeste,Parceiros,Plano Equipe,1,279.2,0.2,0.345
+2026-10-20,Sudeste,Loja fisica,Plano Equipe,12,3350.4,0.2,0.32
+2026-10-20,Centro-Oeste,Loja online,Plano Equipe,7,1954.4,0.2,0.351
+2026-10-20,Sudeste,Parceiros,Modulo Extra,11,312.45,0.05,0.633
+2026-10-20,Sul,Televendas,Plano Equipe,3,942.3,0.1,0.356
+2026-10-20,Centro-Oeste,Loja online,Plano Equipe,4,1326.2,0.05,0.393
+2026-10-21,Nordeste,Televendas,Modulo Extra,3,89.7,0,0.725
+2026-10-21,Sudeste,Parceiros,Modulo Extra,7,188.37,0.1,0.613
+2026-10-22,Sul,Loja online,Plano Basico,5,249.5,0,0.598
+2026-10-22,Nordeste,Parceiros,Plano Pro,3,292.28,0.25,0.366
+2026-10-22,Centro-Oeste,Loja online,Modulo Extra,2,59.8,0,0.734
+2026-10-23,Nordeste,Televendas,Plano Pro,1,103.92,0.2,0.374
+2026-10-23,Nordeste,Loja fisica,Modulo Extra,3,85.21,0.05,0.654
+2026-10-23,Sudeste,Parceiros,Plano Equipe,2,593.3,0.15,0.357
+2026-10-23,Nordeste,Loja fisica,Plano Equipe,7,2198.7,0.1,0.37
+2026-10-24,Centro-Oeste,Televendas,Consultoria,1,756.5,0.15,0.223
+2026-10-25,Nordeste,Loja fisica,Consultoria,1,801.0,0.1,0.319
+2026-10-26,Sudeste,Loja fisica,Plano Equipe,4,1256.4,0.1,0.436
+2026-10-26,Norte,Loja fisica,Plano Pro,2,259.8,0,0.554
+2026-10-26,Sul,Loja fisica,Consultoria,8,7120.0,0,0.349
+2026-10-26,Sudeste,Loja fisica,Plano Equipe,5,1483.25,0.15,0.428
+2026-10-27,Nordeste,Loja fisica,Plano Pro,5,584.55,0.1,0.482
+2026-10-28,Centro-Oeste,Loja online,Plano Equipe,5,1657.75,0.05,0.45
+2026-10-28,Nordeste,Parceiros,Plano Pro,9,935.28,0.2,0.405
+2026-10-29,Norte,Loja online,Consultoria,4,2848.0,0.2,0.255
+2026-10-29,Sudeste,Televendas,Plano Basico,4,169.66,0.15,0.496
+2026-10-29,Sul,Loja fisica,Modulo Extra,6,170.43,0.05,0.674
+2026-10-29,Norte,Parceiros,Plano Pro,5,617.02,0.05,0.521
+2026-10-30,Sul,Loja online,Plano Pro,1,129.9,0,0.53
+2026-10-30,Sul,Loja online,Plano Pro,10,1234.05,0.05,0.463
+2026-10-30,Centro-Oeste,Televendas,Modulo Extra,1,23.92,0.2,0.515
+2026-10-30,Norte,Loja fisica,Plano Equipe,2,628.2,0.1,0.391
+2026-10-30,Centro-Oeste,Televendas,Plano Equipe,1,296.65,0.15,0.322
+2026-10-31,Norte,Loja online,Modulo Extra,4,95.68,0.2,0.549
+2026-10-31,Sul,Televendas,Plano Equipe,4,1116.8,0.2,0.309
+2026-10-31,Sul,Televendas,Modulo Extra,5,134.55,0.1,0.561
+2026-10-31,Sudeste,Loja online,Plano Equipe,14,4886.0,0,0.5
+2026-10-31,Sul,Parceiros,Consultoria,4,3026.0,0.15,0.239
+2026-10-31,Sul,Televendas,Modulo Extra,4,95.68,0.2,0.539
+2026-10-31,Sudeste,Parceiros,Plano Basico,10,399.2,0.2,0.441
+2026-11-01,Norte,Televendas,Plano Equipe,3,994.65,0.05,0.408
+2026-11-01,Sudeste,Loja online,Modulo Extra,11,279.56,0.15,0.61
+2026-11-01,Centro-Oeste,Televendas,Plano Equipe,6,1779.9,0.15,0.3
+2026-11-01,Nordeste,Loja online,Plano Pro,11,1286.01,0.1,0.429
+2026-11-01,Norte,Televendas,Plano Equipe,3,837.6,0.2,0.327
+2026-11-02,Sudeste,Televendas,Plano Basico,5,224.55,0.1,0.513
+2026-11-02,Nordeste,Loja online,Plano Basico,2,94.81,0.05,0.55
+2026-11-02,Nordeste,Parceiros,Plano Basico,8,359.28,0.1,0.57
+2026-11-02,Sul,Loja fisica,Consultoria,12,10680.0,0,0.405
+2026-11-02,Sul,Televendas,Plano Equipe,6,1779.9,0.15,0.332
+2026-11-03,Sul,Loja fisica,Plano Pro,6,740.43,0.05,0.528
+2026-11-03,Centro-Oeste,Loja online,Consultoria,9,7209.0,0.1,0.267
+2026-11-03,Sul,Loja fisica,Plano Basico,7,296.91,0.15,0.466
+2026-11-04,Sul,Parceiros,Modulo Extra,6,161.46,0.1,0.596
+2026-11-04,Norte,Parceiros,Plano Equipe,2,663.1,0.05,0.427
+2026-11-04,Centro-Oeste,Loja fisica,Plano Pro,4,415.68,0.2,0.352
+2026-11-04,Sul,Loja online,Consultoria,2,1602.0,0.1,0.283
+2026-11-04,Sudeste,Televendas,Plano Basico,3,127.24,0.15,0.52
+2026-11-05,Sudeste,Loja fisica,Consultoria,13,9834.5,0.15,0.272
+2026-11-05,Sul,Televendas,Modulo Extra,6,143.52,0.2,0.55
+2026-11-06,Sul,Loja online,Plano Basico,9,449.1,0,0.609
+2026-11-06,Norte,Parceiros,Plano Equipe,4,1186.6,0.15,0.342
+2026-11-06,Sul,Televendas,Plano Equipe,5,1745.0,0,0.494
+2026-11-06,Nordeste,Loja online,Plano Pro,13,1435.39,0.15,0.396
+2026-11-06,Sudeste,Loja fisica,Plano Equipe,14,4153.1,0.15,0.358
+2026-11-06,Nordeste,Loja fisica,Consultoria,3,2670.0,0,0.361
+2026-11-06,Sudeste,Loja online,Plano Basico,11,548.9,0,0.556
+2026-11-06,Sudeste,Parceiros,Modulo Extra,6,170.43,0.05,0.628
+2026-11-07,Norte,Loja online,Plano Equipe,4,1256.4,0.1,0.373
+2026-11-08,Sul,Loja online,Plano Equipe,6,2094.0,0,0.48
+2026-11-09,Norte,Televendas,Consultoria,1,890.0,0,0.322
+2026-11-09,Centro-Oeste,Loja online,Consultoria,2,1424.0,0.2,0.239
+2026-11-09,Nordeste,Loja online,Plano Basico,11,494.01,0.1,0.553
+2026-11-09,Sul,Parceiros,Consultoria,1,845.5,0.05,0.319
+2026-11-09,Sudeste,Parceiros,Plano Basico,4,159.68,0.2,0.449
+2026-11-09,Centro-Oeste,Loja online,Plano Basico,5,224.55,0.1,0.539
+2026-11-09,Sul,Televendas,Plano Basico,6,299.4,0,0.619
+2026-11-10,Sudeste,Loja online,Modulo Extra,12,322.92,0.1,0.624
+2026-11-10,Sudeste,Loja online,Plano Equipe,14,3908.8,0.2,0.301
+2026-11-10,Sudeste,Loja fisica,Plano Basico,16,758.48,0.05,0.548
+2026-11-10,Sul,Televendas,Consultoria,7,4984.0,0.2,0.253
+2026-11-11,Norte,Loja online,Modulo Extra,5,149.5,0,0.676
+2026-11-11,Centro-Oeste,Loja online,Plano Pro,9,993.74,0.15,0.386
+2026-11-11,Centro-Oeste,Televendas,Plano Pro,1,129.9,0,0.551
+2026-11-11,Norte,Loja online,Plano Basico,7,349.3,0,0.605
+2026-11-12,Sul,Televendas,Consultoria,2,1513.0,0.15,0.259
+2026-11-12,Sudeste,Parceiros,Plano Pro,4,493.62,0.05,0.494
+2026-11-13,Centro-Oeste,Loja fisica,Plano Equipe,10,3490.0,0,0.449
+2026-11-13,Sul,Loja fisica,Consultoria,17,12860.5,0.15,0.243
+2026-11-13,Sudeste,Parceiros,Plano Pro,2,246.81,0.05,0.554
+2026-11-13,Sudeste,Loja fisica,Plano Basico,7,279.44,0.2,0.503
+2026-11-13,Norte,Televendas,Consultoria,3,2536.5,0.05,0.344
+2026-11-13,Norte,Televendas,Plano Basico,3,119.76,0.2,0.435
+2026-11-14,Sul,Televendas,Plano Pro,4,519.6,0,0.558
+2026-11-14,Nordeste,Televendas,Consultoria,4,3204.0,0.1,0.294
+2026-11-14,Centro-Oeste,Parceiros,Consultoria,9,7609.5,0.05,0.36
+2026-11-15,Norte,Televendas,Modulo Extra,4,119.6,0,0.691
+2026-11-15,Norte,Parceiros,Consultoria,1,756.5,0.15,0.287
+2026-11-15,Sudeste,Parceiros,Consultoria,5,4227.5,0.05,0.318
+2026-11-15,Sudeste,Televendas,Consultoria,4,2848.0,0.2,0.241
+2026-11-15,Norte,Loja fisica,Modulo Extra,4,95.68,0.2,0.491
+2026-11-16,Nordeste,Loja fisica,Modulo Extra,3,89.7,0,0.691
+2026-11-16,Nordeste,Parceiros,Plano Equipe,6,1989.3,0.05,0.406
+2026-11-16,Norte,Parceiros,Consultoria,5,4227.5,0.05,0.321
+2026-11-16,Sul,Televendas,Plano Basico,5,224.55,0.1,0.53
+2026-11-16,Sul,Parceiros,Plano Pro,7,727.44,0.2,0.362
+2026-11-16,Sudeste,Parceiros,Consultoria,4,2670.0,0.25,0.16
+2026-11-17,Sudeste,Loja online,Plano Equipe,16,4467.2,0.2,0.314
+2026-11-17,Nordeste,Parceiros,Plano Equipe,1,331.55,0.05,0.442
+2026-11-17,Sudeste,Loja fisica,Plano Pro,10,1234.05,0.05,0.517
+2026-11-17,Sul,Televendas,Plano Equipe,2,698.0,0,0.473
+2026-11-17,Centro-Oeste,Loja online,Plano Pro,4,467.64,0.1,0.456
+2026-11-17,Sul,Televendas,Plano Equipe,5,1745.0,0,0.463
+2026-11-18,Sudeste,Loja online,Plano Equipe,1,296.65,0.15,0.297
+2026-11-18,Sul,Parceiros,Plano Basico,10,399.2,0.2,0.445
+2026-11-18,Sudeste,Loja online,Plano Pro,14,1545.81,0.15,0.499
+2026-11-19,Sudeste,Televendas,Plano Pro,10,1169.1,0.1,0.508
+2026-11-19,Norte,Loja fisica,Plano Equipe,6,2094.0,0,0.474
+2026-11-19,Centro-Oeste,Loja fisica,Plano Pro,5,519.6,0.2,0.383
+2026-11-20,Sul,Parceiros,Plano Basico,10,474.05,0.05,0.593
+2026-11-20,Nordeste,Televendas,Modulo Extra,3,89.7,0,0.693
+2026-11-20,Sudeste,Loja fisica,Consultoria,9,8010.0,0,0.403
+2026-11-21,Centro-Oeste,Televendas,Modulo Extra,1,26.91,0.1,0.664
+2026-11-21,Nordeste,Televendas,Plano Basico,1,47.4,0.05,0.612
+2026-11-21,Sudeste,Loja fisica,Consultoria,14,11837.0,0.05,0.351
+2026-11-21,Norte,Parceiros,Modulo Extra,2,47.84,0.2,0.536
+2026-11-21,Nordeste,Parceiros,Plano Equipe,8,2512.8,0.1,0.363
+2026-11-21,Centro-Oeste,Parceiros,Plano Equipe,4,1116.8,0.2,0.353
+2026-11-21,Norte,Parceiros,Plano Pro,4,493.62,0.05,0.458
+2026-11-21,Sudeste,Parceiros,Modulo Extra,14,376.74,0.1,0.634
+2026-11-21,Centro-Oeste,Loja online,Consultoria,4,3560.0,0,0.409
+2026-11-22,Sudeste,Parceiros,Plano Equipe,10,3315.5,0.05,0.422
+2026-11-22,Norte,Televendas,Plano Basico,2,79.84,0.2,0.449
+2026-11-22,Centro-Oeste,Televendas,Plano Equipe,3,942.3,0.1,0.406
+2026-11-24,Sul,Loja fisica,Plano Basico,7,279.44,0.2,0.43
+2026-11-24,Norte,Parceiros,Consultoria,5,4227.5,0.05,0.296
+2026-11-24,Nordeste,Loja fisica,Consultoria,14,10591.0,0.15,0.248
+2026-11-24,Sudeste,Loja fisica,Plano Basico,11,439.12,0.2,0.404
+2026-11-25,Nordeste,Televendas,Plano Equipe,4,1256.4,0.1,0.434
+2026-11-25,Norte,Televendas,Plano Basico,2,99.8,0,0.616
+2026-11-25,Norte,Loja fisica,Plano Equipe,8,2792.0,0,0.492
+2026-11-26,Sul,Parceiros,Plano Equipe,4,1116.8,0.2,0.329
+2026-11-26,Sudeste,Loja fisica,Plano Equipe,15,4188.0,0.2,0.365
+2026-11-26,Sul,Loja online,Plano Equipe,1,314.1,0.1,0.399
+2026-11-27,Sul,Parceiros,Plano Equipe,5,1570.5,0.1,0.439
+2026-11-27,Nordeste,Loja fisica,Plano Equipe,10,3141.0,0.1,0.41
+2026-11-27,Centro-Oeste,Loja online,Modulo Extra,6,152.49,0.15,0.63
+2026-11-27,Sul,Loja fisica,Modulo Extra,5,149.5,0,0.71
+2026-11-27,Norte,Televendas,Plano Basico,4,169.66,0.15,0.465
+2026-11-27,Centro-Oeste,Loja fisica,Plano Pro,10,1299.0,0,0.581
+2026-11-27,Nordeste,Televendas,Modulo Extra,5,119.6,0.2,0.551
+2026-11-27,Nordeste,Televendas,Plano Basico,5,249.5,0,0.638
+2026-11-29,Norte,Loja online,Plano Basico,3,127.24,0.15,0.54
+2026-11-29,Sudeste,Televendas,Modulo Extra,5,149.5,0,0.662
+2026-11-29,Centro-Oeste,Loja online,Plano Equipe,7,2320.85,0.05,0.429
+2026-11-29,Centro-Oeste,Loja fisica,Modulo Extra,7,209.3,0,0.717
+2026-11-29,Norte,Loja fisica,Plano Equipe,2,593.3,0.15,0.364
+2026-11-30,Sudeste,Loja fisica,Consultoria,7,4984.0,0.2,0.168
+2026-11-30,Norte,Loja fisica,Plano Pro,9,1110.64,0.05,0.495
+2026-11-30,Sul,Televendas,Modulo Extra,2,59.8,0,0.734
+2026-11-30,Norte,Parceiros,Plano Pro,3,292.28,0.25,0.365

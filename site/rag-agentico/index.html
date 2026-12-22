@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b0808">
+<title>RAG agêntico com fontes verificadas (demo ao vivo) | ProLL IA</title>
+<meta name="description" content="Demo ao vivo: pergunte e receba respostas com citações verificadas contra uma base de conhecimento.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://demos.proll.ia.br/rag-agentico/">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="preload" href="/assets/fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/styles.css">
+<script src="/config.js"></script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="top"><div class="wrap">
+<a href="/" aria-label="Demos ProLL IA — início"><img src="/assets/logo.svg" alt="ProLL IA" width="160" height="32"></a>
+<nav aria-label="Navegação das demos">
+<a href="/">Início</a><a href="/analista-dados/">Analista de dados</a><a href="/rag-agentico/" aria-current="page">RAG agêntico</a>
+<a href="https://proll.ia.br/">proll.ia.br</a></nav>
+</div></header>
+<main id="conteudo">
+<div class="wrap page">
+<p class="crumbs"><a href="/">Demos</a> / RAG agêntico</p>
+<p class="kicker">Demo ao vivo <span class="chip" data-demo-status="rag" data-label="RAG"></span></p>
+<h1>RAG agêntico com fontes verificadas</h1>
+<p class="lead">Pergunte sobre automação, RAG e agentes de IA. O agente busca no corpus, responde citando as fontes e confere cada citação; sem fonte suficiente, ele diz que não encontrou.</p>
+<div class="notice" role="note"><strong>Aviso de uso:</strong> não envie dados pessoais, sigilosos ou de clientes. Limite de 3 perguntas a cada 10 minutos. Nada do que você escrever é guardado além do necessário para responder.</div>
+<div id="mode-banner" class="banner" hidden role="status"></div>
+<form id="demo-form" class="panel" novalidate>
+<fieldset><legend>Perguntas de exemplo</legend>
+<div class="row">
+<button type="button" class="btn btn-ghost" data-q="O que é RAG e quando vale a pena usar?" data-needs-online>O que é RAG?</button>
+<button type="button" class="btn btn-ghost" data-q="Como citar fontes de forma confiável em uma resposta de IA?" data-needs-online>Como citar fontes?</button>
+<button type="button" class="btn btn-ghost" data-q="Quais cuidados ter ao automatizar um processo com IA?" data-needs-online>Automação responsável</button>
+</div></fieldset>
+<div><label class="label" for="question">Sua pergunta (até 1.000 caracteres)</label>
+<textarea id="question" rows="3" maxlength="1000" placeholder="Ex.: Qual a diferença entre RAG e fine-tuning?" data-needs-online></textarea></div>
+<div class="row"><button id="submit" type="submit" class="btn btn-primary" data-needs-online>Perguntar</button><span id="status" class="status" role="status" aria-live="polite"></span></div>
+</form>
+<section id="result" class="result" hidden aria-label="Resultado">
+<h2>Resposta <span id="r-badge" class="badge"></span></h2>
+<p id="r-answer" class="answer"></p>
+<h3>Fontes</h3>
+<ul id="r-sources" class="sources"></ul>
+</section>
+<section class="limits" aria-labelledby="lim"><h2 id="lim">Limites e segurança</h2>
+<ul><li>3 perguntas a cada 10 minutos por visitante; pergunta de até 1.000 caracteres.</li>
+<li>Respostas só com fontes do corpus; citações inválidas derrubam a resposta.</li>
+<li>Instruções escondidas em documentos ou na pergunta são tratadas como texto, não como ordem.</li>
+<li>Código e workflows: <a href="https://github.com/LeonardoBR9/ai-automation-portfolio">repositório no GitHub</a>.</li></ul></section>
+</div>
+</main>
+<footer><div class="wrap"><span>ProLL IA — demos de portfólio com dados sintéticos.</span>
+<span><a href="https://github.com/LeonardoBR9/ai-automation-portfolio">Código e workflows no GitHub</a></span></div></footer>
+<script src="/assets/app.js" defer></script>
+<script src="/assets/rag.js" defer></script>
+</body>
+</html>

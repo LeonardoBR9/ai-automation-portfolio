@@ -64,6 +64,17 @@ Veja: [`workflows/02-enrollment-scheduling-example.json`](workflows/02-enrollmen
 
 > Os arquivos `.md` dos exemplos estão em inglês.
 
+## Demos ao vivo
+
+Duas demos interativas rodam em uma pilha dedicada e com limite de uso. Aceitam apenas dados sintéticos ou não sensíveis e permanecem desativadas até a ativação explícita.
+
+| Demo | Página | Documentação |
+|---|---|---|
+| Agente analista de dados: envie um CSV, pergunte em linguagem simples e receba SQL, análise e gráficos | [demos.proll.ia.br/analista-dados](https://demos.proll.ia.br/analista-dados/) | [docs](docs/live-demos/analista-dados.md) · [`03-live-data-analyst-demo.json`](workflows/03-live-data-analyst-demo.json) |
+| Assistente de conhecimento com RAG agêntico: busca vetorial e ferramentas, respostas com fontes verificadas | [demos.proll.ia.br/rag-agentico](https://demos.proll.ia.br/rag-agentico/) | [docs](docs/live-demos/rag-agentico.md) · [`04-live-agentic-rag-demo.json`](workflows/04-live-agentic-rag-demo.json) |
+
+> O site estático fica em [`site/`](site/) e é publicado em `demos.proll.ia.br`. Cada página mostra um aviso "offline" até a ativação explícita da demo (`site/config.js`). Dados de exemplo (sintéticos): [`examples/data/`](examples/data/README.md) e [`examples/knowledge-base/`](examples/knowledge-base/README.md). Diferente dos exemplos 01 e 02, estes workflows têm validação de entrada, limite de uso, teto de gasto e sandbox isolado.
+
 ## Como importar e usar com segurança
 
 1. No n8n, escolha **Workflows → Import from file** e selecione um `.json` de `workflows/`.
