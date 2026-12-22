@@ -4,7 +4,7 @@
 
 Workflow: [`workflows/03-live-data-analyst-demo.json`](../../workflows/03-live-data-analyst-demo.json) · Dados de exemplo: [`examples/data/`](../../examples/data/README.md)
 
-> **Status:** a página [demos.proll.ia.br/analista-dados/](https://demos.proll.ia.br/analista-dados/) está publicada; a demo só responde após a ativação autorizada (até lá a página mostra "offline" e não faz nenhuma chamada de rede). O workflow é exportado **inativo** e **sem credenciais**. O código do site está em [`site/`](../../site/).
+> **Status:** a página [demos.proll.ia.br/analista-dados/](https://demos.proll.ia.br/analista-dados/) está publicada e a demo está **online**, com limites (1 análise por visitante a cada 10 minutos; CSV de até 1 MiB, 5.000 linhas e 25 colunas; apenas dados sintéticos ou não sensíveis), CORS restrito e kill switch. Ela pode ser desligada a qualquer momento (manutenção); nesse caso a página mostra "offline" ou "em manutenção" e não faz nenhuma chamada de rede. Não há promessa de disponibilidade 24/7. O workflow é exportado **inativo** e **sem credenciais** para quem importa. O código do site está em [`site/`](../../site/).
 
 ## Arquitetura
 

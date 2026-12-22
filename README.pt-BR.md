@@ -66,14 +66,14 @@ Veja: [`workflows/02-enrollment-scheduling-example.json`](workflows/02-enrollmen
 
 ## Demos ao vivo
 
-Duas demos interativas rodam em uma pilha dedicada e com limite de uso. Aceitam apenas dados sintéticos ou não sensíveis e permanecem desativadas até a ativação explícita.
+Duas demos interativas rodam em uma pilha dedicada e com limite de uso. Ambas estão no ar em [demos.proll.ia.br](https://demos.proll.ia.br/). Aceitam apenas dados sintéticos ou não sensíveis e têm limite por visitante (1 análise a cada 10 minutos; 3 perguntas RAG a cada 10 minutos; CSV de até 1 MiB, 5.000 linhas e 25 colunas). São protegidas por CORS restrito, limite de uso e kill switch, e podem ser desligadas a qualquer momento para manutenção (não há promessa de disponibilidade 24/7).
 
 | Demo | Página | Documentação |
 |---|---|---|
 | Agente analista de dados: envie um CSV, pergunte em linguagem simples e receba SQL, análise e gráficos | [demos.proll.ia.br/analista-dados](https://demos.proll.ia.br/analista-dados/) | [docs](docs/live-demos/analista-dados.md) · [`03-live-data-analyst-demo.json`](workflows/03-live-data-analyst-demo.json) |
 | Assistente de conhecimento com RAG agêntico: busca vetorial e ferramentas, respostas com fontes verificadas | [demos.proll.ia.br/rag-agentico](https://demos.proll.ia.br/rag-agentico/) | [docs](docs/live-demos/rag-agentico.md) · [`04-live-agentic-rag-demo.json`](workflows/04-live-agentic-rag-demo.json) |
 
-> O site estático fica em [`site/`](site/) e é publicado em `demos.proll.ia.br`. Cada página mostra um aviso "offline" até a ativação explícita da demo (`site/config.js`). Dados de exemplo (sintéticos): [`examples/data/`](examples/data/README.md) e [`examples/knowledge-base/`](examples/knowledge-base/README.md). Diferente dos exemplos 01 e 02, estes workflows têm validação de entrada, limite de uso, teto de gasto e sandbox isolado.
+> O site estático fica em [`site/`](site/) e é publicado em `demos.proll.ia.br`. Cada página mostra um aviso "offline" ou de manutenção sempre que a demo estiver desligada (`site/config.js`). Dados de exemplo (sintéticos): [`examples/data/`](examples/data/README.md) e [`examples/knowledge-base/`](examples/knowledge-base/README.md). Diferente dos exemplos 01 e 02, estes workflows têm validação de entrada, limite de uso, teto de gasto e sandbox isolado.
 
 ## Como importar e usar com segurança
 

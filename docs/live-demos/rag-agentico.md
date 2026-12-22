@@ -4,7 +4,7 @@
 
 Workflow: [`workflows/04-live-agentic-rag-demo.json`](../../workflows/04-live-agentic-rag-demo.json) · Corpus: [`examples/knowledge-base/`](../../examples/knowledge-base/README.md)
 
-> **Status:** a página [demos.proll.ia.br/rag-agentico/](https://demos.proll.ia.br/rag-agentico/) está publicada; a demo só responde após a ativação autorizada (até lá a página mostra "offline" e não faz nenhuma chamada de rede). O workflow é exportado **inativo** e **sem credenciais**. O código do site está em [`site/`](../../site/).
+> **Status:** a página [demos.proll.ia.br/rag-agentico/](https://demos.proll.ia.br/rag-agentico/) está publicada e a demo está **online**, com limites (3 perguntas por visitante a cada 10 minutos; apenas dados sintéticos ou não sensíveis), CORS restrito e kill switch. Ela pode ser desligada a qualquer momento (manutenção); nesse caso a página mostra "offline" ou "em manutenção" e não faz nenhuma chamada de rede. Não há promessa de disponibilidade 24/7. O workflow é exportado **inativo** e **sem credenciais** para quem importa. O código do site está em [`site/`](../../site/).
 
 ## Arquitetura
 

@@ -1,5 +1,5 @@
 /* Configuração pública das demos. NÃO coloque segredos aqui.
- * status: "online" (sem chamadas de rede) | "maintenance" | "online".
+ * status: "offline" (sem chamadas de rede) | "maintenance" | "online".
  * Para ativar, troque o status e publique este arquivo; para desligar, volte para "offline". */
 window.DEMO_CONFIG = Object.freeze({
   analista: Object.freeze({
